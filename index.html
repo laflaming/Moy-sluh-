@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
+
 <meta charset="UTF-8">
 
 <meta name="viewport"
 content="width=device-width,initial-scale=1,viewport-fit=cover">
 
-<meta name="theme-color" content="#091422">
+<meta name="theme-color" content="#07121f">
 
 <meta name="apple-mobile-web-app-capable"
 content="yes">
@@ -14,495 +15,424 @@ content="yes">
 <meta name="apple-mobile-web-app-title"
 content="Мой слух">
 
-<title>Мой слух PRO</title>
+<title>Мой слух PRO 5.0</title>
 
 <style>
 
-* {
-  box-sizing: border-box;
-  -webkit-tap-highlight-color: transparent;
+*{
+ box-sizing:border-box;
+ -webkit-tap-highlight-color:transparent;
 }
 
-:root {
-  --bg: #08121f;
-  --card: #122238;
-  --card2: #1b324c;
-  --text: #f2f7ff;
-  --muted: #adc0d6;
-  --border: #29435e;
-  --blue: #4ba6ff;
-  --green: #39d7a0;
-  --red: #ff8787;
-  --yellow: #ffd27c;
-  --warning: #413721;
+:root{
+ --bg:#07121f;
+ --card:#112239;
+ --soft:#1b3451;
+ --text:#f0f7ff;
+ --muted:#aec1d9;
+ --line:#284663;
+ --green:#43d9aa;
+ --blue:#62b3ff;
+ --red:#ff9292;
+ --yellow:#ffd589;
+ --warn:#493b23;
 }
 
-body.light {
-  --bg: #eef3f9;
-  --card: #ffffff;
-  --card2: #e7effa;
-  --text: #142b43;
-  --muted: #526b85;
-  --border: #d6e2ef;
-  --blue: #2682ea;
-  --green: #087e5d;
-  --red: #bc3434;
-  --yellow: #855a00;
-  --warning: #fff2cf;
+body.light{
+ --bg:#edf3fa;
+ --card:#fff;
+ --soft:#e7effa;
+ --text:#132b47;
+ --muted:#526b85;
+ --line:#d4e1ef;
+ --green:#087c58;
+ --blue:#176ab8;
+ --red:#b63737;
+ --yellow:#785100;
+ --warn:#fff0cb;
 }
 
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family:
-    -apple-system,
-    BlinkMacSystemFont,
-    "Segoe UI",
-    sans-serif;
-  min-height: 100vh;
-  transition: background .2s;
+body{
+ margin:0;
+ background:var(--bg);
+ color:var(--text);
+ font-family:-apple-system,BlinkMacSystemFont,
+ "Segoe UI",sans-serif;
+ min-height:100vh;
 }
 
-main {
-  max-width: 650px;
-  margin: auto;
-  padding:
-    calc(16px + env(safe-area-inset-top))
-    16px
-    calc(105px + env(safe-area-inset-bottom));
+main{
+ max-width:680px;
+ margin:auto;
+ padding:calc(15px + env(safe-area-inset-top))
+ 15px calc(110px + env(safe-area-inset-bottom));
 }
 
-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 22px;
+header{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ margin:10px 0 24px;
 }
 
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 23px;
-  font-weight: 800;
+.logo{
+ font-size:23px;
+ font-weight:800;
+ letter-spacing:-.8px;
 }
 
-.badge {
-  background: #39d7a0;
-  color: #082e22;
-  padding: 5px 8px;
-  font-size: 11px;
-  border-radius: 8px;
+.badge{
+ background:#43d9aa;
+ color:#063828;
+ font-size:11px;
+ padding:5px 8px;
+ border-radius:8px;
+ vertical-align:middle;
 }
 
-h1 {
-  font-size: 29px;
-  line-height: 1.2;
-  margin: 12px 0;
+h1{
+ font-size:29px;
+ line-height:1.2;
+ margin:12px 0;
 }
 
-h2 {
-  font-size: 23px;
-  margin: 0 0 15px;
+h2{
+ font-size:22px;
+ margin:0 0 15px;
 }
 
-h3 {
-  font-size: 18px;
-  margin: 15px 0;
+h3{
+ font-size:18px;
+ margin:15px 0;
 }
 
-p, li {
-  line-height: 1.6;
+p,li{
+ line-height:1.55;
 }
 
-li {
-  margin-bottom: 6px;
+small,.muted{
+ color:var(--muted);
+ font-size:14px;
+ line-height:1.5;
 }
 
-ul, ol {
-  padding-left: 22px;
+.card{
+ background:var(--card);
+ border:1px solid var(--line);
+ padding:19px;
+ border-radius:24px;
+ margin-bottom:15px;
+ box-shadow:0 10px 30px #0000000c;
 }
 
-.card {
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 24px;
-  padding: 20px;
-  margin-bottom: 16px;
-  box-shadow: 0 10px 30px #0000000d;
+.hero{
+ background:linear-gradient(135deg,#175b9e,#122c50);
+ color:#fff;
+ padding:23px;
+ border-radius:27px;
+ margin-bottom:21px;
+ text-align:center;
 }
 
-.hero {
-  background:
-    linear-gradient(140deg,#174d89,#122c50);
-  color: white;
-  text-align: center;
-  padding: 27px 18px;
-  border-radius: 26px;
-  margin-bottom: 20px;
+.hero p{
+ color:#dcecff;
 }
 
-.hero p {
-  color: #d6e9ff;
+.panel{
+ background:var(--soft);
+ padding:15px;
+ border-radius:17px;
+ margin:13px 0;
 }
 
-.muted {
-  color: var(--muted);
-  font-size: 14px;
+button{
+ display:block;
+ width:100%;
+ min-height:54px;
+ margin:11px 0 0;
+ background:#52aaff;
+ color:#08213a;
+ border:0;
+ border-radius:16px;
+ padding:14px;
+ font-size:17px;
+ font-weight:700;
+ font-family:inherit;
+ touch-action:manipulation;
+ cursor:pointer;
 }
 
-.center {
-  text-align: center;
+button:disabled{
+ opacity:.4;
 }
 
-.small {
-  font-size: 13px;
+button:active{
+ transform:scale(.98);
 }
 
-.good {
-  color: var(--green);
+.secondary{
+ background:var(--soft);
+ color:var(--text);
 }
 
-.bad {
-  color: var(--red);
+.success{
+ background:#43d9aa;
+ color:#063626;
 }
 
-.yellow {
-  color: var(--yellow);
+.danger{
+ background:#4c2938;
+ color:#ffb3b3;
 }
 
-.blue {
-  color: var(--blue);
+.icon{
+ width:46px;
+ min-height:46px;
+ padding:0;
+ background:var(--card);
+ margin:0;
+ font-size:23px;
 }
 
-button {
-  display: block;
-  width: 100%;
-  background: #479fff;
-  color: #061d35;
-  border: none;
-  border-radius: 16px;
-  min-height: 53px;
-  padding: 15px;
-  font-family: inherit;
-  font-size: 17px;
-  font-weight: 700;
-  cursor: pointer;
-  margin-top: 12px;
-  touch-action: manipulation;
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:11px;
+ margin:15px 0;
 }
 
-button:active {
-  transform: scale(.98);
+.tile{
+ background:var(--card);
+ color:var(--text);
+ border:1px solid var(--line);
+ border-radius:21px;
+ min-height:132px;
+ text-align:left;
+ margin:0;
+ padding:15px;
+ font-size:16px;
 }
 
-button:disabled {
-  opacity: .42;
-  cursor: default;
+.tile span{
+ display:block;
+ font-size:31px;
+ margin-bottom:10px;
 }
 
-.secondary {
-  background: var(--card2);
-  color: var(--text);
+.tile small{
+ display:block;
+ font-size:12px;
+ font-weight:400;
+ margin-top:6px;
 }
 
-.success {
-  background: #39d7a0;
-  color: #063526;
+.center{
+ text-align:center;
 }
 
-.danger {
-  background: #4c2936;
-  color: #ffb0b0;
+.good{
+ color:var(--green);
 }
 
-.iconButton {
-  width: 48px;
-  min-height: 48px;
-  padding: 0;
-  margin: 0;
-  background: var(--card);
-  font-size: 22px;
+.bad{
+ color:var(--red);
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(2,minmax(0,1fr));
-  gap: 12px;
-  margin: 14px 0;
+.blue{
+ color:var(--blue);
 }
 
-.tile {
-  background: var(--card);
-  color: var(--text);
-  border: 1px solid var(--border);
-  min-height: 135px;
-  margin: 0;
-  text-align: left;
-  padding: 16px;
-  border-radius: 22px;
-  font-size: 16px;
+.yellow{
+ color:var(--yellow);
 }
 
-.tile span {
-  display: block;
-  font-size: 31px;
-  margin-bottom: 12px;
+.warning{
+ padding:15px;
+ background:var(--warn);
+ color:var(--yellow);
+ border-radius:16px;
+ font-size:14px;
+ line-height:1.6;
+ margin:15px 0;
 }
 
-.tile small {
-  display: block;
-  color: var(--muted);
-  font-size: 12px;
-  font-weight: 400;
-  margin-top: 6px;
+.big{
+ font-size:39px;
+ font-weight:800;
+ margin:14px 0;
 }
 
-.warning {
-  background: var(--warning);
-  color: var(--yellow);
-  padding: 16px;
-  border-radius: 16px;
-  font-size: 14px;
-  line-height: 1.6;
-  margin: 15px 0;
+.wave{
+ font-size:35px;
+ letter-spacing:4px;
+ color:#6fe8d3;
+ margin:22px 0;
 }
 
-.panel {
-  background: var(--card2);
-  border-radius: 17px;
-  padding: 16px;
-  margin: 14px 0;
+.progress{
+ height:11px;
+ background:var(--soft);
+ border-radius:20px;
+ overflow:hidden;
+ margin:15px 0;
 }
 
-.wave {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 80px;
-  gap: 6px;
-  margin: 10px auto;
+.progress div{
+ height:100%;
+ border-radius:20px;
+ background:linear-gradient(90deg,#52aaff,#43d9aa);
+ transition:width .2s;
 }
 
-.wave i {
-  width: 6px;
-  border-radius: 10px;
-  background: #65e6d5;
+input:not([type=checkbox]),select,textarea{
+ width:100%;
+ padding:14px;
+ border:1px solid var(--line);
+ border-radius:14px;
+ background:var(--soft);
+ color:var(--text);
+ font-size:16px;
+ margin:7px 0 12px;
+ font-family:inherit;
 }
 
-.wave i:nth-child(1) { height: 15px; }
-.wave i:nth-child(2) { height: 31px; }
-.wave i:nth-child(3) { height: 49px; }
-.wave i:nth-child(4) { height: 27px; }
-.wave i:nth-child(5) { height: 65px; }
-.wave i:nth-child(6) { height: 45px; }
-.wave i:nth-child(7) { height: 72px; }
-.wave i:nth-child(8) { height: 50px; }
-.wave i:nth-child(9) { height: 33px; }
-.wave i:nth-child(10) { height: 54px; }
-.wave i:nth-child(11) { height: 35px; }
-.wave i:nth-child(12) { height: 22px; }
-.wave i:nth-child(13) { height: 13px; }
-
-.progress {
-  height: 10px;
-  overflow: hidden;
-  background: var(--card2);
-  border-radius: 20px;
-  margin: 14px 0;
+input[type=checkbox]{
+ width:23px;
+ height:23px;
+ accent-color:#43d9aa;
+ flex-shrink:0;
 }
 
-.progress div {
-  height: 100%;
-  background: linear-gradient(90deg,#479fff,#39d7a0);
-  border-radius: 20px;
-  transition: width .3s;
+label{
+ display:block;
+ margin:12px 0;
+ line-height:1.5;
 }
 
-.frequency {
-  font-size: clamp(34px,10vw,49px);
-  font-weight: 800;
-  margin: 20px 0;
+.check{
+ display:flex;
+ align-items:flex-start;
+ gap:10px;
 }
 
-.ear {
-  color: var(--blue);
-  font-size: 21px;
-  font-weight: 700;
+.slots{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:10px;
+ margin:20px 0;
 }
 
-.intervals {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 10px;
-  margin: 20px 0;
+.slot{
+ height:94px;
+ margin:0;
+ font-size:32px;
+ background:var(--soft);
+ color:var(--text);
+ border:2px solid transparent;
 }
 
-.interval {
-  height: 96px;
-  background: var(--card2);
-  color: var(--text);
-  font-size: 31px;
-  border: 2px solid transparent;
-  margin: 0;
+.slot.active{
+ background:#267fd7;
+ border-color:#a2d6ff;
+ color:white;
+ opacity:1;
+ box-shadow:0 0 20px #52aaff55;
 }
 
-.interval.active {
-  background: #2677d4;
-  border-color: #91ceff;
-  color: white;
-  opacity: 1;
-  box-shadow: 0 0 18px #479fff55;
+.keyboard{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:9px;
 }
 
-.hidden {
-  display: none !important;
+.keyboard button{
+ background:var(--soft);
+ color:var(--text);
+ font-size:26px;
+ min-height:63px;
+ margin:0;
 }
 
-.status {
-  min-height: 52px;
-  font-size: 18px;
-  font-weight: 600;
+table{
+ width:100%;
+ border-collapse:collapse;
+ margin:16px 0;
+ font-size:14px;
 }
 
-.score {
-  font-size: 42px;
-  font-weight: 800;
-  margin: 14px 0;
+td,th{
+ padding:12px 4px;
+ text-align:center;
+ border-bottom:1px solid var(--line);
 }
 
-table {
-  border-collapse: collapse;
-  width: 100%;
-  margin: 16px 0;
-  font-size: 14px;
+th{
+ color:var(--muted);
 }
 
-th, td {
-  text-align: center;
-  border-bottom: 1px solid var(--border);
-  padding: 13px 4px;
+canvas{
+ display:block;
+ width:100%;
+ background:white;
+ border-radius:16px;
+ margin:16px 0;
 }
 
-th {
-  color: var(--muted);
+nav{
+ position:fixed;
+ bottom:0;
+ left:0;
+ right:0;
+ max-width:680px;
+ margin:auto;
+ display:flex;
+ background:var(--card);
+ border-top:1px solid var(--line);
+ padding-bottom:env(safe-area-inset-bottom);
+ z-index:20;
 }
 
-label {
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
-  margin: 16px 0;
-  line-height: 1.5;
+nav button{
+ background:transparent;
+ color:var(--muted);
+ font-size:11px;
+ padding:11px 3px;
+ margin:0;
 }
 
-input[type=checkbox] {
-  width: 24px;
-  height: 24px;
-  flex-shrink: 0;
-  accent-color: #39d7a0;
+nav span{
+ display:block;
+ font-size:23px;
+ margin-bottom:4px;
 }
 
-input[type=number] {
-  width: 100%;
-  padding: 13px 6px;
-  border: 1px solid var(--border);
-  background: var(--card2);
-  color: var(--text);
-  font-size: 17px;
-  border-radius: 10px;
-  text-align: center;
+.hidden{
+ display:none!important;
 }
 
-canvas {
-  display: block;
-  width: 100%;
-  background: white;
-  border-radius: 15px;
-  margin: 18px 0;
+footer{
+ text-align:center;
+ color:var(--muted);
+ font-size:12px;
+ line-height:1.6;
+ margin:20px 0;
 }
 
-.keyboard {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 9px;
-}
-
-.keyboard button {
-  margin: 0;
-  min-height: 65px;
-  background: var(--card2);
-  color: var(--text);
-  font-size: 25px;
-}
-
-.digits {
-  font-size: 39px;
-  font-weight: 800;
-  letter-spacing: 12px;
-  background: var(--card2);
-  padding: 18px;
-  border-radius: 16px;
-  margin: 16px 0;
-}
-
-nav {
-  position: fixed;
-  z-index: 10;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  max-width: 650px;
-  margin: auto;
-  display: flex;
-  justify-content: space-around;
-  background: var(--card);
-  border-top: 1px solid var(--border);
-  padding-bottom: env(safe-area-inset-bottom);
-}
-
-nav button {
-  background: transparent;
-  color: var(--muted);
-  border-radius: 0;
-  font-size: 12px;
-  margin: 0;
-  padding: 10px 4px;
-}
-
-nav span {
-  display: block;
-  font-size: 22px;
-  margin-bottom: 4px;
-}
-
-footer {
-  text-align: center;
-  font-size: 12px;
-  line-height: 1.6;
-  color: var(--muted);
-  padding: 17px 0;
-}
-
-@media print {
-  nav, button, header, footer {
-    display: none !important;
-  }
-
-  body, .card, .panel, .warning {
-    background: white !important;
-    color: black !important;
-    box-shadow: none;
-  }
-
-  .muted, .good, .bad, .yellow, .blue {
-    color: black !important;
-  }
-
-  main {
-    padding: 0;
-  }
+@media print{
+ nav,button,header,footer{
+  display:none!important;
+ }
+ body,.card,.panel,.warning{
+  background:white!important;
+  color:black!important;
+  box-shadow:none;
+ }
+ .good,.bad,.muted,.blue,.yellow{
+  color:black!important;
+ }
+ main{
+  padding:0;
+ }
 }
 
 </style>
@@ -513,2604 +443,2610 @@ footer {
 <main>
 
 <header>
-  <div class="logo">
-    🎧 Мой слух
-    <span class="badge">PRO</span>
-  </div>
+ <div class="logo">
+  🎧 Мой слух
+  <span class="badge">PRO 5.0</span>
+ </div>
 
-  <button id="themeButton"
-          class="iconButton"
-          onclick="toggleTheme()"
-          aria-label="Сменить тему">
-    ☀️
-  </button>
+ <button class="icon"
+ onclick="theme()"
+ id="themeButton">☀️</button>
 </header>
 
 <div id="app"></div>
 
 <footer>
-  Мой слух PRO · Домашняя проверка<br>
-  Не является медицинским диагностическим устройством
+ Мой слух PRO 5.0<br>
+ Домашний скрининг слуха
 </footer>
 
 </main>
 
-<nav id="navigation">
-
-  <button onclick="home()">
-    <span>🏠</span>
-    Главная
-  </button>
-
-  <button onclick="medical()">
-    <span>📊</span>
-    Аудиограмма
-  </button>
-
-  <button onclick="historyPage()">
-    <span>📅</span>
-    История
-  </button>
-
-  <button onclick="information()">
-    <span>ℹ️</span>
-    О слухе
-  </button>
-
+<nav id="nav">
+ <button onclick="home()">
+  <span>🏠</span>Главная
+ </button>
+ <button onclick="dynamics()">
+  <span>📈</span>Динамика
+ </button>
+ <button onclick="historyPage()">
+  <span>📅</span>История
+ </button>
+ <button onclick="profilePage()">
+  <span>👤</span>Профиль
+ </button>
+ <button onclick="about()">
+  <span>ℹ️</span>О слухе
+ </button>
 </nav>
 
 <script>
 
 "use strict";
 
-const $ = id => document.getElementById(id);
+const $=id=>document.getElementById(id);
 
-const frequencyList = [
-  125, 250, 500, 750, 1000,
-  1500, 2000, 3000, 4000,
-  6000, 8000, 12000, 16000
+const FREQ=[
+ 125,250,500,750,1000,1500,2000,
+ 3000,4000,6000,8000,12000,16000
 ];
 
-const quickList = [
-  500, 1000, 2000, 4000
+const QUICK=[500,1000,2000,4000];
+
+const HIGH=[6000,8000,12000,16000];
+
+const DIGITS=[
+ "ноль","один","два","три","четыре",
+ "пять","шесть","семь","восемь","девять"
 ];
 
-const highList = [
-  6000, 8000, 12000, 16000
-];
-
-const names = {
-  quick: "Быстрая проверка",
-  full: "Полная проверка",
-  high: "Высокие частоты",
-  pitch: "Различение высоты",
-  duration: "Различение длительности",
-  speech: "Понимание речи",
-  noise: "Речь в шуме",
-  medical: "Медицинская аудиограмма"
+const TITLES={
+ quick:"Быстрая проверка",
+ full:"Полная проверка",
+ high:"Высокие частоты",
+ pitch:"Различение высоты",
+ duration:"Длительность звука",
+ speech:"Понимание речи",
+ noise:"Речь в шуме",
+ medical:"Медицинская аудиограмма",
+ tinnitus:"Дневник тиннитуса"
 };
 
-const digitNames = [
-  "ноль", "один", "два",
-  "три", "четыре", "пять",
-  "шесть", "семь", "восемь",
-  "девять"
-];
+const HKEY="hearing5_history";
+const PKEY="hearing5_profile";
 
-const HISTORY_KEY = "moy_sluh_history_4";
+let ctx=null;
+let activeSources=new Set();
+let micStream=null;
+let micNode=null;
+let session=0;
+let S=null;
+let current=null;
+let utterance=null;
+let lastNoise=null;
 
-const REFERENCE_LEVEL = -30;
-const QUIET_LIMIT = -78;
-const START_LEVEL = -42;
-
-let audio = null;
-let sources = new Set();
-let runId = 0;
-let state = null;
-let currentResult = null;
-let speechTask = null;
-
-function wave() {
-  return `
-    <div class="wave" aria-hidden="true">
-      ${"<i></i>".repeat(13)}
-    </div>
-  `;
+function escapeText(value){
+ return String(value??"").replace(
+  /[&<>"']/g,
+  c=>({
+   "&":"&amp;",
+   "<":"&lt;",
+   ">":"&gt;",
+   '"':"&quot;",
+   "'":"&#39;"
+  })[c]
+ );
 }
 
-function render(html) {
-  $("app").innerHTML = html;
-  window.scrollTo(0, 0);
+function read(key,def){
+ try{
+  const data=JSON.parse(localStorage.getItem(key));
+  return data??def;
+ }catch(e){
+  return def;
+ }
 }
 
-function escapeHTML(value) {
-  return String(value).replace(
-    /[&<>"']/g,
-    c => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;"
-    })[c]
-  );
+function write(key,value){
+ try{
+  localStorage.setItem(key,JSON.stringify(value));
+  return true;
+ }catch(e){
+  alert("Safari не разрешил сохранить данные.");
+  return false;
+ }
 }
 
-function toggleTheme() {
-  document.body.classList.toggle("light");
+function historyData(){
+ const data=read(HKEY,[]);
+ if(!Array.isArray(data))return [];
 
-  const light =
-    document.body.classList.contains("light");
-
-  $("themeButton").textContent =
-    light ? "🌙" : "☀️";
-
-  try {
-    localStorage.setItem(
-      "hearing_theme",
-      light ? "light" : "dark"
-    );
-  } catch (e) {}
+ return data.filter(r=>
+  r&&
+  Object.prototype.hasOwnProperty.call(TITLES,r.mode)&&
+  Number.isFinite(Date.parse(r.date))&&
+  Array.isArray(r.data)
+ );
 }
 
-try {
-  if (localStorage.getItem("hearing_theme") === "light") {
-    document.body.classList.add("light");
-    $("themeButton").textContent = "🌙";
-  }
-} catch (e) {}
-
-function stopAudio() {
-  for (const source of sources) {
-    try {
-      source.stop();
-    } catch (e) {}
-  }
-
-  sources.clear();
-
-  if ("speechSynthesis" in window) {
-    window.speechSynthesis.cancel();
-  }
-
-  speechTask = null;
+function profile(){
+ const p=read(PKEY,{});
+ return p&&typeof p==="object"?p:{};
 }
 
-function reset() {
-  runId++;
-  stopAudio();
-  state = null;
-  $("navigation").classList.remove("hidden");
+function theme(){
+ document.body.classList.toggle("light");
+ const light=document.body.classList.contains("light");
+ $("themeButton").textContent=light?"🌙":"☀️";
+ write("hearing5_theme",light);
 }
 
-function home() {
-  reset();
-
-  const records = readHistory();
-
-  render(`
-    <div class="hero">
-
-      ${wave()}
-
-      <h1>Здоровье вашего слуха</h1>
-
-      <p>
-        Проверьте, как вы воспринимаете
-        звуки и понимаете речь.
-      </p>
-
-      <button class="success"
-              onclick="setup('full')">
-        Начать полную проверку
-      </button>
-
-    </div>
-
-    <h2>Исследования</h2>
-
-    <div class="grid">
-
-      <button class="tile"
-              onclick="setup('quick')">
-        <span>⚡</span>
-        Быстрый тест
-        <small>4 частоты · 24 задания</small>
-      </button>
-
-      <button class="tile"
-              onclick="setup('full')">
-        <span>🎧</span>
-        Полный тест
-        <small>13 частот · два уха</small>
-      </button>
-
-      <button class="tile"
-              onclick="setup('high')">
-        <span>📈</span>
-        Высокие частоты
-        <small>6 000–16 000 Гц</small>
-      </button>
-
-      <button class="tile"
-              onclick="setup('speech')">
-        <span>🗣️</span>
-        Понимание речи
-        <small>Распознавание цифр</small>
-      </button>
-
-      <button class="tile"
-              onclick="setup('noise')">
-        <span>🔊</span>
-        Речь в шуме
-        <small>Фоновый шум</small>
-      </button>
-
-      <button class="tile"
-              onclick="setup('pitch')">
-        <span>🎵</span>
-        Высота звука
-        <small>Сравнение частот</small>
-      </button>
-
-      <button class="tile"
-              onclick="setup('duration')">
-        <span>⏱️</span>
-        Длительность
-        <small>Сравнение звуков</small>
-      </button>
-
-      <button class="tile"
-              onclick="medical()">
-        <span>🩺</span>
-        Аудиограмма
-        <small>Ввод данных врача</small>
-      </button>
-
-    </div>
-
-    <div class="card">
-
-      <h2>📅 Мои результаты</h2>
-
-      <p class="muted">
-        Сохранено обследований: ${records.length}
-      </p>
-
-      <button class="secondary"
-              onclick="historyPage()">
-        Открыть историю
-      </button>
-
-    </div>
-
-    <div class="warning">
-      При внезапном снижении слуха обратитесь
-      за срочной медицинской помощью сегодня.
-      Не откладывайте обращение ради теста.
-    </div>
-
-    <button class="secondary"
-            onclick="information()">
-      Как работает человеческий слух?
-    </button>
-  `);
+if(read("hearing5_theme",false)){
+ document.body.classList.add("light");
+ $("themeButton").textContent="🌙";
 }
 
-async function enableAudio() {
-  const AC =
-    window.AudioContext ||
-    window.webkitAudioContext;
-
-  if (!AC) {
-    throw new Error("Web Audio API недоступен");
-  }
-
-  if (!audio || audio.state === "closed") {
-    audio = new AC();
-  }
-
-  if (audio.state !== "running") {
-    await audio.resume();
-  }
-
-  if (audio.state !== "running") {
-    throw new Error("Не удалось включить звук");
-  }
+function render(html){
+ $("app").innerHTML=html;
+ window.scrollTo(0,0);
 }
 
-function tone(freq, ear, level, duration, start) {
-  if (!audio || freq >= audio.sampleRate / 2) {
-    throw new Error("Частота не поддерживается");
+function stopMic(){
+ if(micStream){
+  micStream.getTracks().forEach(t=>t.stop());
+ }
+ if(micNode){
+  try{micNode.disconnect();}catch(e){}
+ }
+ micStream=null;
+ micNode=null;
+}
+
+function stopSound(){
+ for(const source of activeSources){
+  try{source.stop();}catch(e){}
+ }
+ activeSources.clear();
+
+ if("speechSynthesis" in window){
+  speechSynthesis.cancel();
+ }
+ utterance=null;
+}
+
+function reset(){
+ session++;
+ stopSound();
+ stopMic();
+ S=null;
+ $("nav").classList.remove("hidden");
+}
+
+function back(){
+ return `
+ <button class="secondary" onclick="home()">
+  ← На главную
+ </button>`;
+}
+
+function tile(icon,title,subtitle,action){
+ return `
+ <button class="tile" onclick="${action}">
+  <span>${icon}</span>
+  ${title}
+  <small>${subtitle}</small>
+ </button>`;
+}
+
+function home(){
+ reset();
+
+ const p=profile();
+
+ const last=historyData().find(r=>r.mode==="quick");
+
+ let lastText="Проверка ещё не проводилась";
+
+ if(last){
+  const hits=last.data.filter(
+   d=>d&&d.hit===true&&!d.catch
+  ).length;
+
+  const total=last.data.filter(d=>d&&!d.catch).length;
+
+  lastText=`Последний быстрый тест: ${hits}/${total}`;
+ }
+
+ render(`
+ <h1>
+  ${p.name
+   ?"Здравствуйте, "+escapeText(p.name)+"!"
+   :"Здоровье вашего слуха"}
+ </h1>
+
+ <p class="muted">
+  Как вы слышите сегодня?
+ </p>
+
+ <div class="hero">
+  <div class="wave">▂ ▃ ▅ █ ▅ ▃ ▂</div>
+
+  <h2>Проверьте свой слух</h2>
+
+  <p>${lastText}</p>
+
+  <button class="success"
+  onclick="setup('quick')">
+   Начать проверку
+  </button>
+ </div>
+
+ <h2>Исследования</h2>
+
+ <div class="grid">
+
+ ${tile("⚡","Быстрый тест",
+ "4 частоты + контроль","setup('quick')")}
+
+ ${tile("🎧","Полная проверка",
+ "13 частот","setup('full')")}
+
+ ${tile("🗣️","Понимание речи",
+ "Распознавание цифр","setup('speech')")}
+
+ ${tile("🔊","Речь в шуме",
+ "Изменяемый шум","setup('noise')")}
+
+ ${tile("🎵","Высокие частоты",
+ "6–16 кГц","setup('high')")}
+
+ ${tile("🎙️","Проверка шума",
+ "Оценка помещения","noisePage()")}
+
+ ${tile("🎼","Высота звука",
+ "Сравнение частот","setup('pitch')")}
+
+ ${tile("⏱️","Длительность",
+ "Сравнение сигналов","setup('duration')")}
+
+ ${tile("👂","Шум в ушах",
+ "Дневник тиннитуса","tinnitusPage()")}
+
+ ${tile("🩺","Аудиограмма",
+ "Данные обследования","medicalPage()")}
+
+ </div>
+
+ <div class="card">
+  <h2>Ваш профиль</h2>
+
+  <p>
+   Наушники:
+   ${escapeText(p.headphones||"Не указаны")}
+  </p>
+
+  <p>
+   Обследований: ${historyData().length}
+  </p>
+
+  <button class="secondary" onclick="profilePage()">
+   Настроить профиль
+  </button>
+ </div>
+
+ <div class="warning">
+  При внезапном ухудшении слуха следует обратиться
+  за срочной медицинской помощью сегодня.
+  Не откладывайте обращение ради проверки.
+ </div>
+ `);
+}
+
+function profilePage(){
+ reset();
+
+ const p=profile();
+
+ const questions=[
+  ["repeat","Часто переспрашиваю собеседников"],
+  ["crowd","Плохо понимаю речь в шуме"],
+  ["tv","Увеличиваю громкость телевизора"],
+  ["ring","Испытываю шум или звон в ушах"],
+  ["unequal","Одно ухо слышит хуже другого"],
+  ["work","Работаю в шумной обстановке"],
+  ["aid","Использую слуховой аппарат"]
+ ];
+
+ render(`
+ <div class="card">
+  <h2>👤 Персональный профиль</h2>
+
+  <label>
+   Имя
+   <input id="pName"
+   maxlength="50"
+   value="${escapeText(p.name)}"
+   placeholder="Ваше имя">
+  </label>
+
+  <label>
+   Возраст
+   <input type="number"
+   id="pAge"
+   min="1" max="120"
+   value="${escapeText(p.age)}">
+  </label>
+
+  <label>
+   Модель наушников
+   <input id="pHead"
+   maxlength="100"
+   value="${escapeText(p.headphones)}"
+   placeholder="Например, AirPods Pro 2">
+  </label>
+
+  <h3>Анкета слуха</h3>
+
+  ${questions.map(([id,text])=>`
+   <label class="check">
+    <input type="checkbox" id="p_${id}"
+    ${p[id]?"checked":""}>
+    <span>${text}</span>
+   </label>
+  `).join("")}
+
+  <div class="warning">
+   Модель наушников используется для сравнения
+   обследований, но не для автоматической
+   медицинской калибровки.
+  </div>
+
+  <button class="success" id="saveProfile">
+   Сохранить профиль
+  </button>
+
+  ${back()}
+ </div>
+ `);
+
+ $("saveProfile").onclick=()=>{
+  const age=$("pAge").value;
+
+  if(age&&(
+   Number(age)<1||
+   Number(age)>120||
+   !Number.isInteger(Number(age))
+  )){
+   alert("Проверьте возраст.");
+   return;
   }
 
-  const oscillator = audio.createOscillator();
-  const gain = audio.createGain();
-  const pan = audio.createStereoPanner();
-
-  oscillator.type = "sine";
-  oscillator.frequency.value = freq;
-
-  pan.pan.value = ear === 0 ? -1 : 1;
-
-  const db = Math.min(level, REFERENCE_LEVEL);
-  const amplitude = Math.pow(10, db / 20);
-
-  const fade = Math.min(0.03, duration / 4);
-
-  gain.gain.setValueAtTime(0, start);
-
-  gain.gain.linearRampToValueAtTime(
-    amplitude,
-    start + fade
-  );
-
-  gain.gain.setValueAtTime(
-    amplitude,
-    start + duration - fade
-  );
-
-  gain.gain.linearRampToValueAtTime(
-    0,
-    start + duration
-  );
-
-  oscillator.connect(gain);
-  gain.connect(pan);
-  pan.connect(audio.destination);
-
-  sources.add(oscillator);
-
-  oscillator.onended = () => {
-    sources.delete(oscillator);
-    oscillator.disconnect();
-    gain.disconnect();
-    pan.disconnect();
+  const obj={
+   name:$("pName").value.trim(),
+   age,
+   headphones:$("pHead").value.trim()
   };
 
-  oscillator.start(start);
-  oscillator.stop(start + duration + 0.01);
-}
-
-function makeNoise(seconds) {
-  const length = Math.ceil(
-    seconds * audio.sampleRate
-  );
-
-  const buffer = audio.createBuffer(
-    1,
-    length,
-    audio.sampleRate
-  );
-
-  const data = buffer.getChannelData(0);
-  const fade = audio.sampleRate * 0.1;
-
-  for (let i = 0; i < length; i++) {
-    const envelope = Math.min(
-      1,
-      i / fade,
-      (length - 1 - i) / fade
-    );
-
-    data[i] =
-      (Math.random() * 2 - 1) *
-      0.005 *
-      envelope;
+  for(const [key] of questions){
+   obj[key]=$("p_"+key).checked;
   }
 
-  const source = audio.createBufferSource();
-
-  source.buffer = buffer;
-  source.connect(audio.destination);
-  sources.add(source);
-
-  source.onended = () => {
-    sources.delete(source);
-    source.disconnect();
-  };
-
-  source.start();
-
-  return source;
+  if(write(PKEY,obj))home();
+ };
 }
 
-function setup(mode) {
-  reset();
+async function audioStart(){
+ const AC=window.AudioContext||window.webkitAudioContext;
 
-  const speech =
-    mode === "speech" || mode === "noise";
+ if(!AC)throw new Error("Web Audio API недоступен");
 
-  state = {
-    mode,
-    phase: "setup",
-    checked: [false, false],
-    previewed: false,
-    busy: false
-  };
+ if(!ctx||ctx.state==="closed"){
+  ctx=new AC();
+ }
 
-  $("navigation").classList.add("hidden");
+ if(ctx.state!=="running"){
+  await ctx.resume();
+ }
 
-  const descriptions = {
-    quick:
-      "Проверка основных речевых частот. " +
-      "Около 2–4 минут.",
-
-    full:
-      "Адаптивное исследование 13 частот " +
-      "для каждого уха. Может занять " +
-      "20–45 минут. Можно делать перерывы.",
-
-    high:
-      "Проверка высоких частот. " +
-      "Результат особенно зависит от наушников.",
-
-    pitch:
-      "Вы услышите два звука. " +
-      "Определите, какой из них выше.",
-
-    duration:
-      "Вы услышите два звука. " +
-      "Определите, какой из них длиннее.",
-
-    speech:
-      "Прослушайте три цифры и введите их. " +
-      "Проверка проводится для обоих ушей вместе.",
-
-    noise:
-      "Распознавайте цифры на фоне шума. " +
-      "Проверка проводится для обоих ушей вместе."
-  };
-
-  render(`
-    <div class="card">
-
-      <h2>${names[mode]}</h2>
-
-      <div class="panel">
-        ${descriptions[mode]}
-      </div>
-
-      <h3>Подготовка</h3>
-
-      <ol>
-        <li>Найдите тихое помещение.</li>
-        <li>Наденьте стереонаушники.</li>
-        <li>Отключите монозвук.</li>
-        <li>Проверьте баланс каналов.</li>
-        <li>Начните с низкой громкости телефона.</li>
-        <li>Не меняйте громкость во время теста.</li>
-      </ol>
-
-      <div class="warning">
-        Не устанавливайте максимальную громкость.
-        Прекратите проверку при боли,
-        дискомфорте или усилении шума в ушах.
-      </div>
-
-      <button class="secondary"
-              onclick="checkEar(0)">
-        🎧 Проверить левый наушник
-      </button>
-
-      <button class="secondary"
-              onclick="checkEar(1)">
-        🎧 Проверить правый наушник
-      </button>
-
-      ${
-        speech
-        ? `
-          <button class="secondary"
-                  onclick="previewSpeech()">
-            🗣 Проверить голос
-          </button>
-
-          <p class="muted">
-            Системный голос телефона может звучать
-            громче тональных сигналов.
-            Сначала проверьте его на низкой громкости.
-          </p>
-        `
-        : ""
-      }
-
-      <p id="setupMessage"
-         class="center muted"
-         aria-live="polite">
-      </p>
-
-      <label>
-        <input type="checkbox"
-               id="confirmSetup"
-               onchange="updateStart()">
-
-        <span>
-          Оба сигнала слышны в соответствующих
-          наушниках. Громкость комфортная.
-          ${speech
-            ? "Голос слышен и понятен."
-            : ""}
-        </span>
-      </label>
-
-      <button id="startButton"
-              class="success"
-              onclick="beginTest()" disabled>
-        Начать тест
-      </button>
-
-      <button class="secondary"
-              onclick="hearingHelp()">
-        Не слышу контрольный сигнал
-      </button>
-
-      <button class="secondary"
-              onclick="home()">
-        ← Вернуться
-      </button>
-
-    </div>
-  `);
+ if(ctx.state!=="running"){
+  throw new Error("Звук недоступен");
+ }
 }
 
-function updateStart() {
-  if (!state || !$("startButton")) return;
+function tone(frequency,ear,level,duration,start){
+ if(frequency>=ctx.sampleRate/2){
+  throw new Error("Частота недоступна");
+ }
 
-  const speech =
-    state.mode === "speech" ||
-    state.mode === "noise";
+ const osc=ctx.createOscillator();
+ const gain=ctx.createGain();
+ const pan=ctx.createStereoPanner();
 
-  $("startButton").disabled =
-    !state.checked.every(Boolean) ||
-    !$("confirmSetup").checked ||
-    state.busy ||
-    (speech && !state.previewed);
+ osc.type="sine";
+ osc.frequency.value=frequency;
+
+ pan.pan.value=ear===0?-1:1;
+
+ const safeLevel=Math.min(level,-30);
+ const amplitude=Math.pow(10,safeLevel/20);
+ const fade=Math.min(.035,duration/4);
+
+ gain.gain.setValueAtTime(0,start);
+ gain.gain.linearRampToValueAtTime(
+  amplitude,start+fade
+ );
+
+ gain.gain.setValueAtTime(
+  amplitude,start+duration-fade
+ );
+
+ gain.gain.linearRampToValueAtTime(
+  0,start+duration
+ );
+
+ osc.connect(gain);
+ gain.connect(pan);
+ pan.connect(ctx.destination);
+
+ activeSources.add(osc);
+
+ osc.onended=()=>{
+  activeSources.delete(osc);
+  osc.disconnect();
+  gain.disconnect();
+  pan.disconnect();
+ };
+
+ osc.start(start);
+ osc.stop(start+duration+.02);
 }
 
-async function checkEar(ear) {
-  if (!state || state.busy) return;
+function shuffle(array){
+ for(let i=array.length-1;i>0;i--){
+  const j=Math.floor(Math.random()*(i+1));
+  [array[i],array[j]]=[array[j],array[i]];
+ }
+ return array;
+}
 
-  const token = ++runId;
+function speechMode(){
+ return S&&["speech","noise"].includes(S.mode);
+}
 
-  state.busy = true;
-  updateStart();
+function setup(mode){
+ reset();
 
-  try {
-    await enableAudio();
+ S={
+  mode,
+  phase:"setup",
+  checks:[false,false],
+  checkedVoice:false,
+  busy:false
+ };
 
-    if (token !== runId) return;
+ $("nav").classList.add("hidden");
 
-    stopAudio();
+ render(`
+ <div class="card">
+  <h2>${TITLES[mode]}</h2>
 
-    tone(
-      1000,
+  <div class="panel">
+  ${
+   mode==="quick"
+   ?"24 звуковых задания и 4 задания без звука."
+   :mode==="full"
+   ?"Адаптивная проверка 13 частот. Может занять 20–45 минут."
+   :mode==="high"
+   ?"Проверка 6 000–16 000 Гц."
+   :speechMode()
+   ?"Распознавание десяти последовательностей из трёх цифр. Оба уха вместе."
+   :"12 заданий на сравнение двух звуков."
+  }
+  </div>
+
+  <h3>Подготовка</h3>
+
+  <ol>
+   <li>Найдите тихое помещение.</li>
+   <li>Наденьте стереонаушники.</li>
+   <li>Отключите монозвук.</li>
+   <li>Начните с низкой громкости.</li>
+   <li>Не изменяйте громкость во время теста.</li>
+  </ol>
+
+  <div class="warning">
+   Не увеличивайте громкость до максимума.
+   Остановите тест при дискомфорте,
+   боли или усилении шума в ушах.
+  </div>
+
+  <button class="secondary"
+  onclick="reference(0)">
+   🎧 Левый наушник
+  </button>
+
+  <button class="secondary"
+  onclick="reference(1)">
+   🎧 Правый наушник
+  </button>
+
+  ${speechMode()?`
+   <button class="secondary"
+   onclick="voicePreview()">
+    🗣️ Проверить голос
+   </button>
+   <p class="muted">
+    Системный голос может быть громче тональных
+    сигналов. Проверьте его на низкой громкости.
+   </p>
+  `:""}
+
+  <p id="setupStatus"
+  class="center muted"
+  aria-live="polite"></p>
+
+  <label class="check">
+   <input type="checkbox"
+   id="confirm"
+   onchange="checkReady()">
+   <span>
+    Сигналы слышны в соответствующих наушниках.
+    Громкость комфортная.
+    ${speechMode()?"Голос слышен и понятен.":""}
+   </span>
+  </label>
+
+  <button id="begin"
+  disabled
+  class="success"
+  onclick="begin()">
+   Начать исследование
+  </button>
+
+  <p class="muted">
+   Если контрольный сигнал не слышен,
+   проверьте оборудование. Не компенсируйте
+   проблему чрезмерной громкостью.
+  </p>
+
+  ${back()}
+ </div>
+ `);
+}
+
+function checkReady(){
+ if(!S||!$("begin"))return;
+
+ $("begin").disabled=
+  S.busy||
+  !S.checks.every(Boolean)||
+  !$("confirm").checked||
+  (speechMode()&&!S.checkedVoice);
+}
+
+async function reference(ear){
+ if(!S||S.busy)return;
+
+ const token=++session;
+
+ S.busy=true;
+ checkReady();
+
+ try{
+  await audioStart();
+
+  if(token!==session)return;
+
+  stopSound();
+
+  tone(1000,ear,-30,.75,ctx.currentTime+.05);
+
+  $("setupStatus").textContent=
+   ear===0?"Левый канал":"Правый канал";
+
+  setTimeout(()=>{
+   if(token!==session||!S)return;
+   S.checks[ear]=true;
+   S.busy=false;
+   checkReady();
+  },900);
+
+ }catch(e){
+  if(token!==session||!S)return;
+
+  S.busy=false;
+
+  $("setupStatus").textContent=
+   "Не удалось включить звук.";
+
+  checkReady();
+ }
+}
+
+function say(text,token,done,fail){
+ if(!("speechSynthesis" in window)){
+  fail();
+  return;
+ }
+
+ const u=new SpeechSynthesisUtterance(text);
+
+ u.lang="ru-RU";
+ u.rate=.8;
+ u.volume=.35;
+
+ const voice=speechSynthesis.getVoices().find(
+  v=>v.lang.toLowerCase().startsWith("ru")
+ );
+
+ if(voice)u.voice=voice;
+
+ let ended=false;
+
+ function finish(ok){
+  if(ended)return;
+  ended=true;
+  clearTimeout(timer);
+
+  if(token!==session)return;
+
+  utterance=null;
+
+  if(ok)done();
+  else fail();
+ }
+
+ const timer=setTimeout(()=>finish(false),14000);
+
+ u.onend=()=>finish(true);
+ u.onerror=()=>finish(false);
+
+ utterance=u;
+
+ try{
+  speechSynthesis.speak(u);
+ }catch(e){
+  finish(false);
+ }
+}
+
+function voicePreview(){
+ if(!S||S.busy)return;
+
+ const token=++session;
+ S.busy=true;
+ checkReady();
+
+ say("Один. Два. Три.",token,()=>{
+  S.busy=false;
+  S.checkedVoice=true;
+  $("setupStatus").textContent="Голос проверен";
+  checkReady();
+ },()=>{
+  stopSound();
+  S.busy=false;
+  $("setupStatus").textContent=
+   "Русский голос недоступен.";
+  checkReady();
+ });
+}
+
+async function begin(){
+ if(!S||$("begin").disabled)return;
+
+ const token=++session;
+ $("begin").disabled=true;
+
+ try{
+  await audioStart();
+ }catch(e){
+  if(token!==session)return;
+  alert("Не удалось включить звук.");
+  checkReady();
+  return;
+ }
+
+ if(token!==session)return;
+
+ stopSound();
+
+ Object.assign(S,{
+  phase:"test",
+  tasks:[],
+  data:[],
+  index:0,
+  ready:false,
+  paused:false,
+  noiseLevel:-64,
+  pauses:0
+ });
+
+ if(speechMode()){
+  S.tasks=Array.from({length:10},()=>({ear:2}));
+ }else{
+  for(let ear=0;ear<2;ear++){
+   const tasks=[];
+
+   if(S.mode==="quick"){
+    for(const freq of QUICK){
+     for(let i=0;i<3;i++){
+      tasks.push({ear,freq,catch:false});
+     }
+    }
+
+    for(let i=0;i<2;i++){
+     tasks.push({
       ear,
-      REFERENCE_LEVEL,
-      0.8,
-      audio.currentTime + 0.05
-    );
-
-    $("setupMessage").textContent =
-      ear === 0
-        ? "Сигнал в левом наушнике"
-        : "Сигнал в правом наушнике";
-
-    setTimeout(() => {
-      if (token !== runId || !state) return;
-
-      state.checked[ear] = true;
-      state.busy = false;
-
-      updateStart();
-    }, 900);
-
-  } catch (error) {
-    if (token !== runId || !state) return;
-
-    state.busy = false;
-
-    $("setupMessage").textContent =
-      "Не удалось включить звук. " +
-      "Проверьте настройки Safari.";
-
-    updateStart();
-  }
-}
-
-function hearingHelp() {
-  alert(
-    "Проверьте подключение наушников, " +
-    "баланс каналов и режим монозвука. " +
-    "Попробуйте другие исправные наушники. " +
-    "Не увеличивайте громкость чрезмерно. " +
-    "Если проблема сохраняется, обратитесь " +
-    "к ЛОР-врачу или сурдологу."
-  );
-}
-
-function speak(text, token, done, failed) {
-  if (
-    !("speechSynthesis" in window) ||
-    !("SpeechSynthesisUtterance" in window)
-  ) {
-    failed();
-    return;
-  }
-
-  const utterance = new SpeechSynthesisUtterance(text);
-
-  utterance.lang = "ru-RU";
-  utterance.rate = 0.8;
-  utterance.pitch = 1;
-  utterance.volume = 0.45;
-
-  const voice =
-    speechSynthesis.getVoices().find(
-      v => v.lang.toLowerCase().startsWith("ru")
-    );
-
-  if (voice) utterance.voice = voice;
-
-  let finished = false;
-
-  function finish(success) {
-    if (finished) return;
-
-    finished = true;
-    clearTimeout(timer);
-
-    if (token !== runId) return;
-
-    speechTask = null;
-
-    if (success) done();
-    else failed();
-  }
-
-  const timer = setTimeout(
-    () => finish(false),
-    14000
-  );
-
-  utterance.onend = () => finish(true);
-  utterance.onerror = () => finish(false);
-
-  speechTask = utterance;
-
-  try {
-    speechSynthesis.speak(utterance);
-  } catch (e) {
-    finish(false);
-  }
-}
-
-function previewSpeech() {
-  if (!state || state.busy) return;
-
-  const token = ++runId;
-
-  state.busy = true;
-  updateStart();
-
-  $("setupMessage").textContent =
-    "Проверка русского голоса…";
-
-  speak(
-    "Один. Два. Три.",
-    token,
-
-    () => {
-      state.previewed = true;
-      state.busy = false;
-
-      $("setupMessage").textContent =
-        "Проверка голоса завершена";
-
-      updateStart();
-    },
-
-    () => {
-      state.busy = false;
-
-      $("setupMessage").textContent =
-        "Голос недоступен. Проверьте наличие " +
-        "русского голоса в настройках iPhone.";
-
-      updateStart();
-    }
-  );
-}
-
-async function beginTest() {
-  if (!state || $("startButton").disabled) return;
-
-  const token = ++runId;
-
-  $("startButton").disabled = true;
-
-  try {
-    await enableAudio();
-  } catch (error) {
-    if (token !== runId) return;
-
-    $("setupMessage").textContent =
-      "Не удалось включить звук.";
-
-    updateStart();
-    return;
-  }
-
-  if (token !== runId) return;
-
-  stopAudio();
-
-  state.phase = "test";
-  state.index = 0;
-  state.tasks = [];
-  state.results = [];
-  state.paused = false;
-  state.ready = false;
-
-  const mode = state.mode;
-
-  if (mode === "speech" || mode === "noise") {
-    state.tasks = Array.from(
-      {length: 10},
-      () => ({ear: 2})
-    );
-  } else {
-    for (let ear = 0; ear < 2; ear++) {
-      if (mode === "quick") {
-        for (let repeat = 0; repeat < 3; repeat++) {
-          for (const freq of quickList) {
-            state.tasks.push({ear, freq});
-          }
-        }
-      }
-
-      if (mode === "full" || mode === "high") {
-        const freqs =
-          mode === "full" ? frequencyList : highList;
-
-        for (const freq of freqs) {
-          state.tasks.push({ear, freq});
-        }
-      }
-
-      if (mode === "pitch" || mode === "duration") {
-        for (let i = 0; i < 6; i++) {
-          state.tasks.push({ear, difficulty: i});
-        }
-      }
-    }
-  }
-
-  nextTask();
-}
-
-function testLayout(content) {
-  const task = state.tasks[state.index];
-
-  const earName =
-    task.ear === 2
-      ? "Оба уха"
-      : task.ear === 0
-      ? "Левое ухо · L"
-      : "Правое ухо · R";
-
-  const progress =
-    state.index / state.tasks.length * 100;
-
-  render(`
-    <div class="card center">
-
-      <h2>${names[state.mode]}</h2>
-
-      <div class="ear">${earName}</div>
-
-      <div class="progress">
-        <div style="width:${progress}%"></div>
-      </div>
-
-      <p class="muted">
-        Этап ${state.index + 1}
-        из ${state.tasks.length}
-      </p>
-
-      ${content}
-
-      <button class="secondary"
-              onclick="pauseTest()">
-        ⏸ Пауза
-      </button>
-
-      <button class="danger"
-              onclick="home()">
-        ■ Остановить проверку
-      </button>
-
-    </div>
-  `);
-}
-
-function nextTask() {
-  if (!state || state.paused) return;
-
-  if (state.index >= state.tasks.length) {
-    finishTest();
-    return;
-  }
-
-  state.level = START_LEVEL;
-  state.streak = 0;
-  state.reversals = [];
-  state.direction = 0;
-  state.attempts = 0;
-  state.ceilingMisses = 0;
-  state.floorHits = 0;
-
-  playCurrent();
-}
-
-function playCurrent() {
-  if (!state || state.paused) return;
-
-  if (
-    state.mode === "speech" ||
-    state.mode === "noise"
-  ) {
-    speechScreen();
-  } else if (
-    state.mode === "pitch" ||
-    state.mode === "duration"
-  ) {
-    comparisonTrial();
-  } else {
-    hearingTrial();
-  }
-}
-
-function hearingTrial() {
-  const token = ++runId;
-
-  stopAudio();
-
-  const task = state.tasks[state.index];
-
-  if (task.freq >= audio.sampleRate / 2) {
-    recordThreshold(null, "unsupported");
-    return;
-  }
-
-  state.ready = false;
-
-  const adaptive = state.mode !== "quick";
-
-  testLayout(`
-    <div class="frequency">
-      ${task.freq.toLocaleString("ru-RU")} Гц
-    </div>
-
-    ${
-      adaptive
-        ? `<p class="muted">
-             Попытка ${state.attempts + 1}
-           </p>`
-        : ""
+      freq:QUICK[Math.floor(Math.random()*4)],
+      catch:true
+     });
     }
 
-    <p id="testStatus"
-       class="status"
-       aria-live="polite">
-      Слушайте три интервала…
-    </p>
+    S.tasks.push(...shuffle(tasks));
+   }
 
-    <div class="intervals">
+   if(["full","high"].includes(S.mode)){
+    const frequencies=S.mode==="full"?FREQ:HIGH;
 
-      <button class="interval"
-              id="slot0"
-              onclick="answerTone(0)"
-              disabled>1</button>
+    for(const freq of frequencies){
+     tasks.push({ear,freq});
+    }
 
-      <button class="interval"
-              id="slot1"
-              onclick="answerTone(1)"
-              disabled>2</button>
+    S.tasks.push(...tasks);
+   }
 
-      <button class="interval"
-              id="slot2"
-              onclick="answerTone(2)"
-              disabled>3</button>
+   if(["pitch","duration"].includes(S.mode)){
+    for(let i=0;i<6;i++){
+     tasks.push({ear,difficulty:i});
+    }
 
-    </div>
+    S.tasks.push(...shuffle(tasks));
+   }
+  }
+ }
 
-    <button id="unheard"
-            class="secondary"
-            onclick="answerTone(-1)"
-            disabled>
-      Не слышу
-    </button>
+ nextTask();
+}
 
-    <p class="muted">
-      В одном из трёх интервалов прозвучит
-      сигнал. После воспроизведения выберите
-      его номер. Не угадывайте.
-    </p>
-  `);
+function nextTask(){
+ if(!S||S.paused)return;
 
-  state.correctSlot =
-    Math.floor(Math.random() * 3);
+ if(S.index>=S.tasks.length){
+  finish();
+  return;
+ }
 
-  const start = audio.currentTime + 0.55;
-  const gap = 1;
+ Object.assign(S,{
+  ready:false,
+  level:-42,
+  attempts:0,
+  streak:0,
+  turns:[],
+  direction:0,
+  misses:0,
+  quietHits:0
+ });
 
-  try {
-    tone(
-      task.freq,
-      task.ear,
-      state.level,
-      0.55,
-      start + state.correctSlot * gap + 0.1
-    );
-  } catch (e) {
-    pauseTest();
-    return;
+ playTask();
+}
+
+function taskLayout(content){
+ const t=S.tasks[S.index];
+
+ const ear=t.ear===2
+ ?"Оба уха"
+ :t.ear===0?"🔵 Левое ухо":"🔴 Правое ухо";
+
+ render(`
+ <div class="card center">
+  <h2>${TITLES[S.mode]}</h2>
+
+  <h3 class="blue">${ear}</h3>
+
+  <div class="progress">
+   <div style="width:${100*S.index/S.tasks.length}%">
+   </div>
+  </div>
+
+  <p class="muted">
+   Этап ${S.index+1} из ${S.tasks.length}
+  </p>
+
+  ${content}
+
+  <button class="secondary"
+  onclick="pauseTest()">
+   ⏸ Пауза
+  </button>
+
+  <button class="danger"
+  onclick="home()">
+   ■ Остановить
+  </button>
+ </div>
+ `);
+}
+
+function playTask(){
+ if(!S||S.paused)return;
+
+ if(speechMode()){
+  speechScreen();
+ }else if(["pitch","duration"].includes(S.mode)){
+  compareTask();
+ }else{
+  toneTask();
+ }
+}
+
+function toneTask(){
+ const token=++session;
+
+ stopSound();
+
+ const t=S.tasks[S.index];
+
+ if(t.freq>=ctx.sampleRate/2){
+  saveThreshold(null,"unsupported");
+  return;
+ }
+
+ S.ready=false;
+
+ const adaptive=S.mode!=="quick";
+
+ taskLayout(`
+  <div class="big">
+   ${t.freq.toLocaleString("ru-RU")} Гц
+  </div>
+
+  ${adaptive?`
+   <p class="muted">
+    Попытка ${S.attempts+1}
+   </p>
+  `:""}
+
+  <p id="message" aria-live="polite">
+   Внимательно слушайте…
+  </p>
+
+  <div class="slots">
+   ${[0,1,2].map(i=>`
+    <button class="slot"
+    id="slot${i}"
+    onclick="toneAnswer(${i})"
+    disabled>${i+1}</button>
+   `).join("")}
+  </div>
+
+  <button class="secondary"
+  id="nothing"
+  onclick="toneAnswer(-1)"
+  disabled>
+   Не слышу
+  </button>
+
+  <p class="muted">
+   ${S.mode==="quick"
+    ?"В некоторых заданиях звука не будет. Если ничего не услышали, нажмите «Не слышу»."
+    :"Выберите интервал со звуком. Если не слышали — не угадывайте."}
+  </p>
+ `);
+
+ S.expected=t.catch?-1:Math.floor(Math.random()*3);
+
+ const start=ctx.currentTime+.55;
+
+ try{
+  if(!t.catch){
+   tone(
+    t.freq,t.ear,S.level,.55,
+    start+S.expected+.1
+   );
+  }
+ }catch(e){
+  pauseTest();
+  return;
+ }
+
+ function frame(){
+  if(token!==session||!S||S.paused)return;
+
+  if(ctx.state!=="running"){
+   pauseTest();
+   return;
   }
 
-  function frame() {
-    if (
-      token !== runId ||
-      !state ||
-      state.paused
-    ) return;
+  const elapsed=ctx.currentTime-start;
 
-    if (audio.state !== "running") {
-      pauseTest();
-      return;
-    }
+  for(let i=0;i<3;i++){
+   const local=elapsed-i;
 
-    const elapsed = audio.currentTime - start;
+   $("slot"+i).classList.toggle(
+    "active",local>=0&&local<.82
+   );
+  }
 
-    for (let i = 0; i < 3; i++) {
-      const relative = elapsed - i * gap;
+  if(elapsed>=3){
+   for(let i=0;i<3;i++){
+    $("slot"+i).disabled=false;
+   }
 
-      $("slot" + i).classList.toggle(
-        "active",
-        relative >= 0 && relative < 0.82
-      );
-    }
+   $("nothing").disabled=false;
+   $("message").textContent=
+    "В каком интервале был звук?";
 
-    if (elapsed >= gap * 3) {
-      for (let i = 0; i < 3; i++) {
-        $("slot" + i).disabled = false;
-      }
-
-      $("unheard").disabled = false;
-
-      $("testStatus").textContent =
-        "В каком интервале был звук?";
-
-      state.ready = true;
-      return;
-    }
-
-    requestAnimationFrame(frame);
+   S.ready=true;
+   return;
   }
 
   requestAnimationFrame(frame);
+ }
+
+ requestAnimationFrame(frame);
 }
 
-function answerTone(choice) {
-  if (!state || !state.ready || state.paused) {
-    return;
-  }
+function toneAnswer(choice){
+ if(!S||!S.ready||S.paused)return;
 
-  state.ready = false;
+ S.ready=false;
 
-  const task = state.tasks[state.index];
-  const hit = choice === state.correctSlot;
+ const t=S.tasks[S.index];
+ const hit=choice===S.expected;
 
-  if (state.mode === "quick") {
-    state.results.push({
-      ear: task.ear,
-      freq: task.freq,
-      hit
-    });
-
-    state.index++;
-    nextTask();
-    return;
-  }
-
-  state.attempts++;
-
-  let direction = 0;
-
-  if (hit) {
-    state.streak++;
-    state.ceilingMisses = 0;
-
-    if (state.level === QUIET_LIMIT) {
-      state.floorHits++;
-    } else {
-      state.floorHits = 0;
-    }
-
-    if (state.streak >= 2) {
-      state.streak = 0;
-      direction = -1;
-    }
-  } else {
-    state.streak = 0;
-    state.floorHits = 0;
-    direction = 1;
-
-    if (state.level === REFERENCE_LEVEL) {
-      state.ceilingMisses++;
-    } else {
-      state.ceilingMisses = 0;
-    }
-  }
-
-  if (state.ceilingMisses >= 3) {
-    recordThreshold(null, "notDetected");
-    return;
-  }
-
-  if (state.floorHits >= 3) {
-    recordThreshold(QUIET_LIMIT, "belowRange");
-    return;
-  }
-
-  if (direction !== 0) {
-    if (
-      state.direction !== 0 &&
-      state.direction !== direction
-    ) {
-      state.reversals.push(state.level);
-    }
-
-    state.direction = direction;
-
-    const step = state.reversals.length < 2
-      ? 6 : 3;
-
-    state.level = Math.max(
-      QUIET_LIMIT,
-      Math.min(
-        REFERENCE_LEVEL,
-        state.level + direction * step
-      )
-    );
-  }
-
-  if (state.reversals.length >= 6) {
-    const values = state.reversals.slice(-4);
-
-    const mean =
-      values.reduce((a,b) => a + b, 0) /
-      values.length;
-
-    recordThreshold(
-      Math.round(mean * 10) / 10,
-      "estimated"
-    );
-
-    return;
-  }
-
-  if (state.attempts >= 24) {
-    recordThreshold(null, "uncertain");
-    return;
-  }
-
-  hearingTrial();
-}
-
-function recordThreshold(value, status) {
-  const task = state.tasks[state.index];
-
-  state.results.push({
-    ear: task.ear,
-    freq: task.freq,
-    value,
-    status
+ if(S.mode==="quick"){
+  S.data.push({
+   ear:t.ear,
+   freq:t.freq,
+   catch:!!t.catch,
+   hit
   });
 
-  state.index++;
-
+  S.index++;
   nextTask();
-}
+  return;
+ }
 
-function comparisonTrial() {
-  const token = ++runId;
+ S.attempts++;
 
-  stopAudio();
+ let direction=0;
 
-  const task = state.tasks[state.index];
+ if(hit){
+  S.misses=0;
+  S.streak++;
 
-  const pitch = state.mode === "pitch";
+  S.quietHits=S.level===-78
+   ?S.quietHits+1:0;
 
-  const differences = pitch
-    ? [200,150,100,75,50,25]
-    : [0.30,0.25,0.20,0.15,0.10,0.05];
+  if(S.streak>=2){
+   direction=-1;
+   S.streak=0;
+  }
+ }else{
+  S.streak=0;
+  S.quietHits=0;
+  direction=1;
+  S.misses=S.level===-30?S.misses+1:0;
+ }
 
-  state.ready = false;
-  state.correctSlot = Math.random() < 0.5 ? 0 : 1;
+ if(S.misses>=3){
+  saveThreshold(null,"notDetected");
+  return;
+ }
 
-  testLayout(`
-    ${wave()}
+ if(S.quietHits>=3){
+  saveThreshold(-78,"belowRange");
+  return;
+ }
 
-    <p id="compareStatus"
-       class="status"
-       aria-live="polite">
-      Слушайте два звука…
-    </p>
-
-    <div class="grid">
-
-      <button id="first"
-              onclick="answerComparison(0)"
-              disabled>
-        Первый
-      </button>
-
-      <button id="second"
-              onclick="answerComparison(1)"
-              disabled>
-        Второй
-      </button>
-
-    </div>
-
-    <button id="unknown"
-            class="secondary"
-            onclick="answerComparison(-1)"
-            disabled>
-      Не различаю
-    </button>
-  `);
-
-  const start = audio.currentTime + 0.5;
-
-  for (let i = 0; i < 2; i++) {
-    const target = state.correctSlot === i;
-
-    const freq = pitch && target
-      ? 1000 + differences[task.difficulty]
-      : 1000;
-
-    const duration = !pitch && target
-      ? 0.3 + differences[task.difficulty]
-      : 0.3;
-
-    tone(
-      freq,
-      task.ear,
-      -36,
-      duration,
-      start + i * 1.1
-    );
+ if(direction){
+  if(S.direction&&S.direction!==direction){
+   S.turns.push(S.level);
   }
 
-  function frame() {
-    if (token !== runId || !state) return;
+  S.direction=direction;
 
-    if (audio.state !== "running") {
-      pauseTest();
-      return;
-    }
+  const step=S.turns.length<2?6:3;
 
-    if (audio.currentTime >= start + 1.9) {
-      $("compareStatus").textContent =
-        pitch
-          ? "Какой звук был выше?"
-          : "Какой звук был длиннее?";
+  S.level=Math.min(
+   -30,
+   Math.max(-78,S.level+direction*step)
+  );
+ }
 
-      $("first").disabled = false;
-      $("second").disabled = false;
-      $("unknown").disabled = false;
+ if(S.turns.length>=6){
+  const values=S.turns.slice(-4);
+  const mean=values.reduce((a,b)=>a+b,0)/4;
+  const spread=Math.max(...values)-Math.min(...values);
 
-      state.ready = true;
-      return;
-    }
+  saveThreshold(
+   Math.round(mean*10)/10,
+   spread>12?"variable":"estimated"
+  );
 
-    requestAnimationFrame(frame);
+  return;
+ }
+
+ if(S.attempts>=24){
+  saveThreshold(null,"uncertain");
+  return;
+ }
+
+ toneTask();
+}
+
+function saveThreshold(value,status){
+ const t=S.tasks[S.index];
+
+ S.data.push({
+  freq:t.freq,
+  ear:t.ear,
+  value,
+  status,
+  attempts:S.attempts
+ });
+
+ S.index++;
+ nextTask();
+}
+
+function compareTask(){
+ const token=++session;
+
+ stopSound();
+
+ const t=S.tasks[S.index];
+ const pitch=S.mode==="pitch";
+
+ const difference=pitch
+ ?[200,150,100,75,50,25]
+ :[.30,.25,.20,.15,.10,.05];
+
+ S.expected=Math.random()<.5?0:1;
+ S.ready=false;
+
+ taskLayout(`
+  <div class="wave">▂ ▅ █ ▅ ▂</div>
+
+  <p id="message">Слушайте два звука…</p>
+
+  <div class="grid">
+   <button id="first"
+   onclick="compareAnswer(0)"
+   disabled>Первый</button>
+
+   <button id="second"
+   onclick="compareAnswer(1)"
+   disabled>Второй</button>
+  </div>
+
+  <button id="unknown"
+  class="secondary"
+  onclick="compareAnswer(-1)"
+  disabled>Не различаю</button>
+ `);
+
+ const start=ctx.currentTime+.5;
+
+ for(let i=0;i<2;i++){
+  const target=i===S.expected;
+  const f=pitch&&target
+   ?1000+difference[t.difficulty]:1000;
+
+  const duration=!pitch&&target
+   ?.3+difference[t.difficulty]:.3;
+
+  tone(f,t.ear,-36,duration,start+i*1.1);
+ }
+
+ function frame(){
+  if(token!==session||!S)return;
+
+  if(ctx.state!=="running"){
+   pauseTest();
+   return;
+  }
+
+  if(ctx.currentTime>=start+1.9){
+   $("message").textContent=pitch
+    ?"Какой звук выше?"
+    :"Какой звук длиннее?";
+
+   for(const id of ["first","second","unknown"]){
+    $(id).disabled=false;
+   }
+
+   S.ready=true;
+   return;
   }
 
   requestAnimationFrame(frame);
+ }
+
+ requestAnimationFrame(frame);
 }
 
-function answerComparison(choice) {
-  if (!state || !state.ready) return;
+function compareAnswer(choice){
+ if(!S||!S.ready)return;
 
-  state.ready = false;
+ S.ready=false;
 
-  const task = state.tasks[state.index];
+ const t=S.tasks[S.index];
 
-  state.results.push({
-    ear: task.ear,
-    hit: choice === state.correctSlot
-  });
+ S.data.push({
+  ear:t.ear,
+  difficulty:t.difficulty,
+  hit:choice===S.expected
+ });
 
-  state.index++;
-
-  nextTask();
+ S.index++;
+ nextTask();
 }
 
-function speechScreen() {
-  runId++;
-  stopAudio();
+function noiseSource(level){
+ const length=Math.floor(ctx.sampleRate*14);
+ const buffer=ctx.createBuffer(1,length,ctx.sampleRate);
+ const data=buffer.getChannelData(0);
 
-  state.ready = false;
-  state.entered = "";
+ const amplitude=Math.pow(
+  10,Math.min(level,-42)/20
+ );
 
-  testLayout(`
-    ${wave()}
-
-    <p id="speechStatus"
-       class="status"
-       aria-live="polite">
-      Нажмите кнопку и прослушайте три цифры.
-    </p>
-
-    <button id="listenButton"
-            onclick="playSpeech()">
-      ▶ Прослушать
-    </button>
-
-    <div id="speechAnswers"></div>
-  `);
-}
-
-function playSpeech() {
-  if (!state || state.paused) return;
-
-  const token = ++runId;
-
-  $("listenButton").disabled = true;
-
-  const digits = Array.from(
-    {length: 3},
-    () => Math.floor(Math.random() * 10)
+ for(let i=0;i<length;i++){
+  const fade=Math.min(
+   1,i/(ctx.sampleRate*.1),
+   (length-i)/(ctx.sampleRate*.1)
   );
 
-  state.expected = digits.join("");
+  data[i]=(Math.random()*2-1)*amplitude*fade;
+ }
 
-  const text = digits
-    .map(i => digitNames[i])
-    .join(". ") + ".";
+ const source=ctx.createBufferSource();
 
-  $("speechStatus").textContent =
-    "Внимательно слушайте…";
+ source.buffer=buffer;
+ source.connect(ctx.destination);
+ activeSources.add(source);
 
-  let noiseSource = null;
+ source.onended=()=>{
+  activeSources.delete(source);
+  source.disconnect();
+ };
 
-  if (state.mode === "noise") {
-    if (!audio || audio.state !== "running") {
-      pauseTest();
-      return;
-    }
+ source.start();
 
-    noiseSource = makeNoise(12);
-  }
-
-  function stopNoise() {
-    if (noiseSource) {
-      try {
-        noiseSource.stop();
-      } catch (e) {}
-    }
-  }
-
-  speak(
-    text,
-    token,
-
-    () => {
-      stopNoise();
-
-      state.ready = true;
-
-      $("speechStatus").textContent =
-        "Введите услышанные цифры";
-
-      $("listenButton").classList.add("hidden");
-
-      $("speechAnswers").innerHTML = `
-        <div id="digitDisplay"
-             class="digits">
-          ___
-        </div>
-
-        <div class="keyboard">
-          ${
-            [
-              "1","2","3",
-              "4","5","6",
-              "7","8","9",
-              "⌫","0","✓"
-            ].map(key => `
-              <button onclick="digitKey('${key}')">
-                ${key}
-              </button>
-            `).join("")
-          }
-        </div>
-
-        <button class="secondary"
-                onclick="answerSpeech('')">
-          Не расслышал
-        </button>
-      `;
-    },
-
-    () => {
-      stopNoise();
-      stopAudio();
-
-      $("speechStatus").textContent =
-        "Не удалось воспроизвести голос. " +
-        "Проверьте русский голос Safari.";
-
-      $("listenButton").disabled = false;
-    }
-  );
+ return source;
 }
 
-function digitKey(key) {
-  if (!state || !state.ready) return;
+function speechScreen(){
+ session++;
+ stopSound();
 
-  if (key === "⌫") {
-    state.entered = state.entered.slice(0,-1);
-  } else if (key === "✓") {
-    if (state.entered.length === 3) {
-      answerSpeech(state.entered);
-    }
+ S.ready=false;
+ S.entered="";
 
-    return;
-  } else if (state.entered.length < 3) {
-    state.entered += key;
+ taskLayout(`
+  <div class="wave">▂ ▃ ▆ █ ▆ ▃ ▂</div>
+
+  <p id="voiceStatus">
+   Прослушайте три цифры и введите их.
+  </p>
+
+  <button id="listen"
+  onclick="playSpeech()">
+   ▶ Прослушать
+  </button>
+
+  <div id="answers"></div>
+
+  ${S.mode==="noise"?`
+   <p class="muted">
+    Громкость фонового шума изменяется
+    в зависимости от ответов.
+   </p>
+  `:""}
+ `);
+}
+
+function playSpeech(){
+ if(!S||S.paused||$("listen").disabled)return;
+
+ const token=++session;
+
+ $("listen").disabled=true;
+
+ const digits=Array.from(
+  {length:3},
+  ()=>Math.floor(Math.random()*10)
+ );
+
+ S.expected=digits.join("");
+
+ const text=digits.map(
+  d=>DIGITS[d]
+ ).join(". ")+".";
+ 
+ let noise=null;
+
+ if(S.mode==="noise"){
+  if(ctx.state!=="running"){
+   pauseTest();
+   return;
   }
 
-  $("digitDisplay").textContent =
-    state.entered.padEnd(3,"_");
-}
+  noise=noiseSource(S.noiseLevel);
+ }
 
-function answerSpeech(answer) {
-  if (!state || !state.ready) return;
-
-  state.ready = false;
-
-  let correctDigits = 0;
-
-  for (let i = 0; i < 3; i++) {
-    if (answer[i] === state.expected[i]) {
-      correctDigits++;
-    }
+ function stopNoise(){
+  if(noise){
+   try{noise.stop();}catch(e){}
   }
+ }
 
-  state.results.push({
-    ear: 2,
-    hit: answer === state.expected,
-    correctDigits
-  });
+ $("voiceStatus").textContent="Слушайте…";
 
-  state.index++;
+ say(text,token,()=>{
+  stopNoise();
 
-  nextTask();
-}
+  S.ready=true;
 
-function pauseTest() {
-  if (
-    !state ||
-    state.phase !== "test" ||
-    state.paused
-  ) return;
+  $("listen").classList.add("hidden");
 
-  runId++;
-  stopAudio();
+  $("voiceStatus").textContent=
+   "Введите услышанные цифры";
 
-  state.paused = true;
-  state.ready = false;
+  $("answers").innerHTML=`
+   <div class="panel big"
+   id="digits"
+   style="letter-spacing:13px">
+    ___
+   </div>
 
-  render(`
-    <div class="card center">
+   <div class="keyboard">
 
-      <div style="font-size:60px">⏸️</div>
+    ${["1","2","3","4","5","6",
+    "7","8","9","⌫","0","✓"].map(key=>`
+     <button onclick="digit('${key}')">
+      ${key}
+     </button>
+    `).join("")}
 
-      <h2>Проверка приостановлена</h2>
+   </div>
 
-      <p>
-        Завершено этапов:
-        ${state.index} из ${state.tasks.length}
-      </p>
-
-      <p class="muted">
-        Сделайте перерыв.
-        Текущий сигнал будет повторён.
-      </p>
-
-      <button class="success"
-              onclick="resumeTest()">
-        ▶ Продолжить
-      </button>
-
-      <button class="danger"
-              onclick="home()">
-        Завершить и выйти
-      </button>
-
-    </div>
-  `);
-}
-
-async function resumeTest() {
-  if (!state || !state.paused) return;
-
-  const token = ++runId;
-
-  try {
-    await enableAudio();
-
-    if (token !== runId || !state) return;
-
-    state.paused = false;
-
-    playCurrent();
-  } catch (e) {
-    alert("Не удалось включить звук.");
-  }
-}
-
-document.addEventListener(
-  "visibilitychange",
-  () => {
-    if (!document.hidden) return;
-
-    if (state && state.phase === "test") {
-      pauseTest();
-    } else if (state && state.phase === "setup") {
-      runId++;
-      stopAudio();
-      state.busy = false;
-      updateStart();
-    } else {
-      stopAudio();
-    }
-  }
-);
-
-function finishTest() {
-  const result = {
-    date: new Date().toISOString(),
-    mode: state.mode,
-    data: state.results
-  };
-
-  reset();
-
-  showResult(result);
-}
-
-function resultButtons() {
-  return `
-    <button id="saveButton"
-            class="success"
-            onclick="saveResult()">
-      💾 Сохранить результат
-    </button>
-
-    <button class="secondary"
-            onclick="window.print()">
-      📄 Печать / PDF
-    </button>
-
-    <button class="secondary"
-            onclick="home()">
-      ← На главную
-    </button>
+   <button class="secondary"
+   onclick="speechAnswer('')">
+    Не расслышал
+   </button>
   `;
+ },()=>{
+  stopNoise();
+  stopSound();
+
+  $("voiceStatus").textContent=
+   "Не удалось воспроизвести голос.";
+
+  $("listen").disabled=false;
+ });
 }
 
-function showResult(result) {
-  reset();
+function digit(key){
+ if(!S||!S.ready)return;
 
-  currentResult = result;
+ if(key==="⌫"){
+  S.entered=S.entered.slice(0,-1);
+ }else if(key==="✓"){
+  if(S.entered.length===3){
+   speechAnswer(S.entered);
+  }
+  return;
+ }else if(S.entered.length<3){
+  S.entered+=key;
+ }
 
-  if (result.mode === "medical") {
-    showMedicalResult(result);
+ $("digits").textContent=S.entered.padEnd(3,"_");
+}
+
+function speechAnswer(answer){
+ if(!S||!S.ready)return;
+
+ S.ready=false;
+
+ let recognized=0;
+
+ for(let i=0;i<3;i++){
+  if(answer[i]===S.expected[i])recognized++;
+ }
+
+ const hit=answer===S.expected;
+
+ S.data.push({
+  hit,
+  recognized,
+  noiseLevel:S.mode==="noise"?S.noiseLevel:null
+ });
+
+ if(S.mode==="noise"){
+  S.noiseLevel=Math.min(
+   -42,Math.max(-72,S.noiseLevel+(hit?3:-3))
+  );
+ }
+
+ S.index++;
+ nextTask();
+}
+
+function pauseTest(){
+ if(!S||S.phase!=="test"||S.paused)return;
+
+ session++;
+ stopSound();
+
+ S.paused=true;
+ S.ready=false;
+ S.pauses++;
+
+ render(`
+ <div class="card center">
+  <div class="big">⏸</div>
+
+  <h2>Проверка приостановлена</h2>
+
+  <p>
+   Пройдено ${S.index} из ${S.tasks.length}
+  </p>
+
+  <button class="success" onclick="resumeTest()">
+   Продолжить
+  </button>
+
+  ${back()}
+ </div>
+ `);
+}
+
+async function resumeTest(){
+ if(!S||!S.paused)return;
+
+ const token=++session;
+
+ try{
+  await audioStart();
+
+  if(token!==session||!S)return;
+
+  S.paused=false;
+  playTask();
+ }catch(e){
+  alert("Не удалось включить звук.");
+ }
+}
+
+function noisePage(){
+ reset();
+
+ render(`
+ <div class="card center">
+  <h2>🎙️ Проверка окружающего шума</h2>
+
+  <p>
+   Положите телефон рядом с собой.
+   Не разговаривайте в течение восьми секунд.
+  </p>
+
+  <div class="panel">
+   <div class="big" id="noiseNumber">—</div>
+
+   <div class="progress">
+    <div id="noiseBar" style="width:0%"></div>
+   </div>
+
+   <p id="noiseStatus">Ожидание измерения</p>
+  </div>
+
+  <button id="micButton" onclick="measureNoise()">
+   Включить микрофон
+  </button>
+
+  <div class="warning">
+   Измеряется цифровой уровень микрофона,
+   а не откалиброванные дБ SPL.
+   Оценка зависит от модели телефона,
+   микрофона и автоматической регулировки усиления.
+  </div>
+
+  <p class="muted">
+   Микрофон используется только для текущей
+   оценки. Приложение не сохраняет запись
+   и не отправляет её на сервер.
+  </p>
+
+  ${back()}
+ </div>
+ `);
+}
+
+async function measureNoise(){
+ const token=++session;
+
+ stopMic();
+
+ $("micButton").disabled=true;
+
+ try{
+  await audioStart();
+
+  if(token!==session)return;
+
+  if(!navigator.mediaDevices?.getUserMedia){
+   throw new Error("Микрофон недоступен");
+  }
+
+  const stream=await navigator.mediaDevices.getUserMedia({
+   audio:{
+    echoCancellation:false,
+    autoGainControl:false,
+    noiseSuppression:false
+   }
+  });
+
+  if(token!==session){
+   stream.getTracks().forEach(t=>t.stop());
+   return;
+  }
+
+  micStream=stream;
+
+  micNode=ctx.createMediaStreamSource(stream);
+
+  const analyser=ctx.createAnalyser();
+  analyser.fftSize=2048;
+
+  micNode.connect(analyser);
+
+  const samples=new Float32Array(analyser.fftSize);
+  const levels=[];
+
+  const start=performance.now();
+
+  function frame(){
+   if(token!==session)return;
+
+   analyser.getFloatTimeDomainData(samples);
+
+   let sum=0;
+
+   for(const sample of samples){
+    sum+=sample*sample;
+   }
+
+   const rms=Math.sqrt(sum/samples.length);
+   const db=20*Math.log10(Math.max(rms,.000001));
+
+   levels.push(db);
+
+   $("noiseNumber").textContent=
+    db.toFixed(1)+" дБFS";
+
+   $("noiseBar").style.width=
+    Math.max(0,Math.min(100,(db+90)*1.25))+"%";
+
+   const elapsed=(performance.now()-start)/1000;
+
+   $("noiseStatus").textContent=
+    "Осталось "+Math.max(0,Math.ceil(8-elapsed))+" сек.";
+
+   if(elapsed<8){
+    requestAnimationFrame(frame);
     return;
+   }
+
+   stopMic();
+
+   const sorted=[...levels].sort((a,b)=>a-b);
+
+   const median=sorted[Math.floor(sorted.length/2)];
+
+   const high=sorted[Math.floor(sorted.length*.95)];
+
+   const variation=high-median;
+
+   lastNoise={
+    median:Math.round(median*10)/10,
+    variation:Math.round(variation*10)/10,
+    date:Date.now()
+   };
+
+   $("noiseNumber").textContent=
+    median.toFixed(1)+" дБFS";
+
+   $("noiseStatus").textContent=
+    median<=-110
+     ?"Недостаточный сигнал микрофона."
+     :variation>12
+     ?"Обнаружены заметные изменения шума. Найдите более спокойное помещение."
+     :"Уровень сигнала относительно стабилен. Это не гарантирует достаточной тишины.";
+
+   $("micButton").disabled=false;
+   $("micButton").textContent="Повторить измерение";
   }
 
-  const date = new Date(result.date)
-    .toLocaleString("ru-RU");
+  requestAnimationFrame(frame);
 
-  const adaptive =
-    result.mode === "full" ||
-    result.mode === "high";
+ }catch(e){
+  if(token!==session)return;
 
-  const speech =
-    result.mode === "speech" ||
-    result.mode === "noise";
+  stopMic();
 
-  let content = "";
+  $("noiseStatus").textContent=
+   "Нет доступа к микрофону. Откройте сайт по HTTPS и разрешите доступ в Safari.";
 
-  if (adaptive) {
-    content = adaptiveReport(result.data);
-  } else {
-    const total = result.data.length;
-
-    const correct = result.data.filter(
-      item => item.hit === true
-    ).length;
-
-    const percent = Math.round(
-      correct / total * 100
-    );
-
-    content += `
-      <div class="panel center">
-
-        <div class="score blue">
-          ${percent}%
-        </div>
-
-        <strong>
-          ${correct} из ${total}
-          правильных ответов
-        </strong>
-
-        <p class="muted">
-          Это результат заданий,
-          а не процент сохранности слуха.
-        </p>
-
-      </div>
-    `;
-
-    if (speech) {
-      const digits = result.data.reduce(
-        (sum,item) =>
-          sum + Number(item.correctDigits || 0),
-        0
-      );
-
-      content += `
-        <div class="panel">
-
-          <h3>Распознавание речи</h3>
-
-          <p>
-            Правильно распознано цифр:
-            <strong>${digits} из ${total * 3}</strong>
-          </p>
-
-          <p>
-            Полностью распознано последовательностей:
-            <strong>${correct} из ${total}</strong>
-          </p>
-
-          <p class="muted">
-            Результат зависит от произношения
-            системного голоса, внимания и настроек
-            воспроизведения телефона.
-          </p>
-
-        </div>
-      `;
-    } else {
-      for (let ear = 0; ear < 2; ear++) {
-        const items = result.data.filter(
-          item => item.ear === ear
-        );
-
-        const hits = items.filter(
-          item => item.hit
-        ).length;
-
-        const value = items.length
-          ? hits / items.length * 100
-          : 0;
-
-        content += `
-          <div class="panel">
-
-            <h3>
-              ${ear === 0
-                ? "🔵 Левое ухо"
-                : "🔴 Правое ухо"}
-            </h3>
-
-            <strong>
-              ${hits} из ${items.length}
-            </strong>
-
-            <div class="progress">
-              <div style="
-                width:${value}%;
-                background:${ear === 0
-                  ? "#479fff"
-                  : "#ff8080"}">
-              </div>
-            </div>
-
-          </div>
-        `;
-      }
-
-      if (result.mode === "quick") {
-        content += `
-          <h3>Результаты по частотам</h3>
-
-          <table>
-
-            <thead>
-              <tr>
-                <th>Частота</th>
-                <th>Левое</th>
-                <th>Правое</th>
-              </tr>
-            </thead>
-
-            <tbody>
-
-              ${
-                quickList.map(freq => {
-                  const cells = [0,1].map(ear => {
-                    const hits = result.data.filter(
-                      item =>
-                        item.freq === freq &&
-                        item.ear === ear &&
-                        item.hit
-                    ).length;
-
-                    const color = hits === 3
-                      ? "good"
-                      : hits === 2
-                      ? "yellow"
-                      : "bad";
-
-                    return `
-                      <td class="${color}">
-                        ${hits}/3
-                      </td>
-                    `;
-                  }).join("");
-
-                  return `
-                    <tr>
-                      <td>${freq} Гц</td>
-                      ${cells}
-                    </tr>
-                  `;
-                }).join("")
-              }
-
-            </tbody>
-
-          </table>
-        `;
-      }
-    }
-
-    content += `
-      <h3>Ваш результат</h3>
-
-      <p>
-        ${
-          correct === total
-            ? "Вы правильно выполнили все задания. " +
-              "Это хороший результат данного теста, " +
-              "но он не исключает нарушения слуха."
-            : "В некоторых заданиях возникли трудности. " +
-              "Повторите проверку в тихой комнате " +
-              "после отдыха."
-        }
-      </p>
-    `;
-  }
-
-  render(`
-    <div class="card">
-
-      <h2>Результаты проверки</h2>
-
-      <p class="muted">
-        ${escapeHTML(names[result.mode])}<br>
-        ${escapeHTML(date)}
-      </p>
-
-      ${content}
-
-      <h3>Рекомендации</h3>
-
-      <ul>
-        <li>
-          Если трудности повторяются, пройдите
-          профессиональную проверку слуха.
-        </li>
-
-        <li>
-          Если одно ухо слышит заметно хуже
-          другого, обратитесь к специалисту.
-        </li>
-
-        <li>
-          При постоянном шуме в ушах или
-          затруднённом понимании речи
-          проконсультируйтесь с сурдологом.
-        </li>
-      </ul>
-
-      <div class="warning">
-        Домашний тест не определяет медицинскую
-        степень тугоухости или глухоту.
-        При внезапном снижении слуха обратитесь
-        за срочной помощью сегодня.
-      </div>
-
-      ${resultButtons()}
-
-    </div>
-  `);
-
-  if (adaptive) {
-    drawChart(result.data);
-  }
+  $("micButton").disabled=false;
+ }
 }
 
-function formatLevel(item) {
-  if (!item) return "—";
+document.addEventListener("visibilitychange",()=>{
+ if(!document.hidden)return;
 
-  if (item.status === "notDetected") {
-    return "Н/О";
+ if(S&&S.phase==="test"){
+  pauseTest();
+ }else{
+  session++;
+  stopMic();
+  stopSound();
+
+  if(S&&S.phase==="setup"){
+   S.busy=false;
+   checkReady();
   }
 
-  if (item.status === "uncertain") {
-    return "?";
+  if($("micButton")){
+   $("micButton").disabled=false;
+   $("noiseStatus").textContent="Измерение прервано.";
   }
+ }
+});
 
-  if (item.status === "unsupported") {
-    return "—";
-  }
+function finish(){
+ const p=profile();
 
-  if (item.status === "belowRange") {
-    return "≤ " + Number(item.value);
-  }
+ const result={
+  date:new Date().toISOString(),
+  mode:S.mode,
+  data:S.data,
+  pauses:S.pauses,
+  headphones:p.headphones||"",
+  noise:lastNoise&&Date.now()-lastNoise.date<600000
+   ?lastNoise:null
+ };
 
-  return Number.isFinite(item.value)
-    ? String(item.value)
-    : "—";
+ showResult(result);
 }
 
-function adaptiveReport(data) {
-  const freqs = [...new Set(
-    data.map(item => Number(item.freq))
-  )].sort((a,b) => a-b);
+function quickQuality(data){
+ const controls=data.filter(d=>d.catch);
 
-  const missing = data.filter(
-    item => item.status === "notDetected"
-  ).length;
+ const correctControls=controls.filter(d=>d.hit).length;
 
-  const uncertain = data.filter(
-    item => item.status === "uncertain"
-  ).length;
+ let consistent=0;
 
-  return `
-    <h3>График чувствительности</h3>
+ for(let ear=0;ear<2;ear++){
+  for(const freq of QUICK){
+   const group=data.filter(d=>
+    !d.catch&&d.ear===ear&&d.freq===freq
+   );
 
-    <canvas id="chart"
-            width="960"
-            height="620">
-    </canvas>
+   const hits=group.filter(d=>d.hit).length;
 
-    <p class="center">
-      <span class="blue">× Левое ухо</span>
-      &nbsp;&nbsp;
-      <span class="bad">○ Правое ухо</span>
+   if(group.length===3&&(hits===0||hits===3)){
+    consistent++;
+   }
+  }
+ }
+
+ return {correctControls,consistent};
+}
+
+function scoreReport(r){
+ const items=r.data.filter(d=>!d.catch);
+
+ const hits=items.filter(d=>d.hit).length;
+
+ const percent=items.length
+ ?Math.round(hits/items.length*100):0;
+
+ let html=`
+ <div class="panel center">
+  <div class="big blue">${percent}%</div>
+
+  <strong>
+   ${hits} из ${items.length}
+   правильных ответов
+  </strong>
+
+  <p class="muted">
+   Это успешность выполнения заданий,
+   а не процент сохранности слуха.
+  </p>
+ </div>
+ `;
+
+ if(["speech","noise"].includes(r.mode)){
+  const digits=r.data.reduce(
+   (sum,d)=>sum+Number(d.recognized||0),0
+  );
+
+  html+=`
+   <div class="panel">
+    <h3>Распознавание речи</h3>
+    <p>
+     Распознано цифр:
+     <strong>${digits} из ${r.data.length*3}</strong>
     </p>
+   </div>
+  `;
 
-    <p class="muted">
-      Чем выше точка на графике,
-      тем более тихий цифровой сигнал
-      удалось обнаружить.
-    </p>
-
-    <table>
-
-      <thead>
-        <tr>
-          <th>Частота</th>
-          <th>Левое</th>
-          <th>Правое</th>
-        </tr>
-      </thead>
-
-      <tbody>
-
-        ${
-          freqs.map(freq => {
-            const left = data.find(
-              item =>
-                item.freq === freq &&
-                item.ear === 0
-            );
-
-            const right = data.find(
-              item =>
-                item.freq === freq &&
-                item.ear === 1
-            );
-
-            return `
-              <tr>
-                <td>${freq} Гц</td>
-
-                <td class="blue">
-                  ${formatLevel(left)}
-                </td>
-
-                <td class="bad">
-                  ${formatLevel(right)}
-                </td>
-              </tr>
-            `;
-          }).join("")
-        }
-
-      </tbody>
-
-    </table>
-
-    <div class="panel">
-      <p>
-        Сигнал не обнаружен:
-        <strong>${missing}</strong>
-      </p>
-
-      <p>
-        Нестабильных измерений:
-        <strong>${uncertain}</strong>
-      </p>
-    </div>
-
-    <p class="muted">
-      Значения приведены в дБFS —
-      единицах цифрового сигнала.
-      <br><br>
-      Н/О — сигнал не обнаружен в пределах теста.
-      <br>
-      ? — результат нестабилен.
-      <br>
-      — частота не поддерживается.
-      <br>
-      ≤ — достигнут нижний предел теста.
-    </p>
-
+  if(r.mode==="noise"){
+   html+=`
     <div class="warning">
-      Это не медицинская аудиограмма.
-      На результат влияют наушники,
-      громкость телефона и окружающий шум.
-      Высокие частоты могут быть недоступны
-      из-за оборудования.
+     Шум изменялся в зависимости от ответов.
+     Громкость системного голоса и шума
+     не откалиброваны относительно друг друга.
+     Это не клинический DIN-тест.
     </div>
+   `;
+  }
+
+  return html;
+ }
+
+ for(let ear=0;ear<2;ear++){
+  const group=items.filter(d=>d.ear===ear);
+
+  const correct=group.filter(d=>d.hit).length;
+
+  html+=`
+   <div class="panel">
+    <h3>${ear===0?"🔵 Левое ухо":"🔴 Правое ухо"}</h3>
+
+    <strong>${correct} из ${group.length}</strong>
+
+    <div class="progress">
+     <div style="
+      width:${100*correct/Math.max(1,group.length)}%;
+      background:${ear===0?"#52aaff":"#ff8080"}">
+     </div>
+    </div>
+   </div>
   `;
+ }
+
+ if(r.mode==="quick"){
+  const quality=quickQuality(r.data);
+
+  html+=`
+   <h3>Частоты</h3>
+
+   <table>
+    <tr>
+     <th>Частота</th>
+     <th>Левое</th>
+     <th>Правое</th>
+    </tr>
+
+    ${QUICK.map(freq=>{
+     const cells=[0,1].map(ear=>{
+      const count=items.filter(d=>
+       d.freq===freq&&d.ear===ear&&d.hit
+      ).length;
+
+      const color=count===3?"good":count===2?"yellow":"bad";
+
+      return `<td class="${color}">${count}/3</td>`;
+     }).join("");
+
+     return `<tr><td>${freq} Гц</td>${cells}</tr>`;
+    }).join("")}
+   </table>
+
+   <h3>Качество прохождения</h3>
+
+   <div class="panel">
+    <p>
+     Контрольные задания:
+     <strong>${quality.correctControls}/4</strong>
+    </p>
+
+    <p>
+     Полностью совпадающие серии ответов:
+     <strong>${quality.consistent}/8</strong>
+    </p>
+
+    <p>
+     Приостановок:
+     <strong>${Number(r.pauses||0)}</strong>
+    </p>
+
+    ${r.noise?`
+     <p>
+      Предварительный уровень микрофона:
+      ${Number(r.noise.median)} дБFS
+     </p>
+    `:""}
+
+    <p class="${quality.correctControls<3?"bad":"good"}">
+     ${quality.correctControls<3
+      ?"Обнаружены ложные ответы. Повторите тест."
+      :"Частых ложных ответов в контрольных заданиях не выявлено."}
+    </p>
+
+    <small>
+     Контрольные задания не доказывают
+     клиническую точность результата.
+    </small>
+   </div>
+  `;
+ }
+
+ return html;
 }
 
-function drawChart(data) {
-  const canvas = $("chart");
-  if (!canvas) return;
+function thresholdText(item){
+ if(!item)return "—";
 
-  const ctx = canvas.getContext("2d");
+ if(item.status==="notDetected")return "Н/О";
+ if(item.status==="uncertain")return "?";
+ if(item.status==="unsupported")return "—";
+ if(item.status==="belowRange")return "≤ −78";
+ if(item.status==="variable")return "~"+Number(item.value);
 
-  const W = canvas.width;
-  const H = canvas.height;
+ return Number.isFinite(item.value)
+ ?String(item.value):"—";
+}
 
-  const left = 100;
-  const right = 50;
-  const top = 70;
-  const bottom = 110;
+function thresholdReport(r){
+ const freqs=[...new Set(
+  r.data.map(d=>Number(d.freq))
+ )].sort((a,b)=>a-b);
 
-  const width = W - left - right;
-  const height = H - top - bottom;
+ return `
+ <h3>График чувствительности</h3>
 
-  const freqs = [...new Set(
-    data.map(item => item.freq)
-  )].sort((a,b) => a-b);
+ <canvas id="chart" width="960" height="600"></canvas>
 
-  if (!freqs.length) return;
+ <p class="center">
+  <span class="blue">× Левое ухо</span>
+  &nbsp;
+  <span class="bad">○ Правое ухо</span>
+ </p>
 
-  const x = index =>
-    left +
-    index /
-    Math.max(1, freqs.length - 1) *
-    width;
+ <table>
+  <tr>
+   <th>Гц</th>
+   <th>Левое</th>
+   <th>Правое</th>
+  </tr>
 
-  const y = level =>
-    top +
-    (level - QUIET_LIMIT) /
-    (REFERENCE_LEVEL - QUIET_LIMIT) *
-    height;
+  ${freqs.map(freq=>{
+   const a=r.data.find(d=>d.freq===freq&&d.ear===0);
+   const b=r.data.find(d=>d.freq===freq&&d.ear===1);
 
-  ctx.fillStyle = "#ffffff";
-  ctx.fillRect(0,0,W,H);
+   return `
+    <tr>
+     <td>${freq}</td>
+     <td class="blue">${thresholdText(a)}</td>
+     <td class="bad">${thresholdText(b)}</td>
+    </tr>
+   `;
+  }).join("")}
+ </table>
 
-  ctx.font = "25px sans-serif";
+ <p class="muted">
+  Чем выше точка, тем более тихий цифровой
+  сигнал был обнаружен.<br><br>
+  Н/О — сигнал не обнаружен в пределах теста.<br>
+  ? — недостаточно стабильный результат.<br>
+  ~ — повышенный разброс ответов.<br>
+  — частота недоступна.
+ </p>
 
-  for (
-    let value = QUIET_LIMIT;
-    value <= REFERENCE_LEVEL;
-    value += 6
-  ) {
-    ctx.strokeStyle = "#c6d4e4";
-    ctx.lineWidth = 1.5;
+ <div class="warning">
+  График построен в цифровых дБFS.
+  Это не медицинские дБ HL.
+  На результат влияют характеристики наушников
+  и громкость телефона.
+ </div>
+ `;
+}
 
-    ctx.beginPath();
-    ctx.moveTo(left,y(value));
-    ctx.lineTo(W-right,y(value));
-    ctx.stroke();
+function drawGraph(labels,series,min,max,invert,unit){
+ const canvas=$("chart");
+ if(!canvas||!labels.length)return;
 
-    ctx.fillStyle = "#29415c";
-    ctx.textAlign = "right";
-    ctx.fillText(value,left-13,y(value)+8);
-  }
+ const g=canvas.getContext("2d");
 
-  freqs.forEach((freq,index) => {
-    ctx.strokeStyle = "#d2deeb";
+ const W=canvas.width,H=canvas.height;
+ const L=100,R=55,T=65,B=100;
 
-    ctx.beginPath();
-    ctx.moveTo(x(index),top);
-    ctx.lineTo(x(index),H-bottom);
-    ctx.stroke();
+ const x=i=>L+
+  (labels.length===1?.5:i/(labels.length-1))*
+  (W-L-R);
 
-    ctx.fillStyle = "#29415c";
-    ctx.textAlign = "center";
+ const y=v=>T+
+  (invert?(v-min)/(max-min):(max-v)/(max-min))*
+  (H-T-B);
 
-    const label = freq >= 1000
-      ? freq / 1000 + "k"
-      : String(freq);
+ g.fillStyle="#fff";
+ g.fillRect(0,0,W,H);
 
-    ctx.font = "21px sans-serif";
+ g.font="23px sans-serif";
 
-    ctx.fillText(
-      label,
-      x(index),
-      H-bottom+37
-    );
+ for(let i=0;i<=6;i++){
+  const value=min+(max-min)*i/6;
+
+  g.strokeStyle="#d1dce9";
+  g.lineWidth=1.5;
+
+  g.beginPath();
+  g.moveTo(L,y(value));
+  g.lineTo(W-R,y(value));
+  g.stroke();
+
+  g.fillStyle="#29415c";
+  g.textAlign="right";
+  g.fillText(Math.round(value),L-12,y(value)+7);
+ }
+
+ labels.forEach((label,i)=>{
+  g.strokeStyle="#dee7f0";
+
+  g.beginPath();
+  g.moveTo(x(i),T);
+  g.lineTo(x(i),H-B);
+  g.stroke();
+
+  g.fillStyle="#29415c";
+  g.textAlign="center";
+  g.font="20px sans-serif";
+  g.fillText(String(label),x(i),H-B+35);
+ });
+
+ g.fillStyle="#223b57";
+ g.textAlign="left";
+ g.font="bold 25px sans-serif";
+ g.fillText(unit,20,35);
+
+ series.forEach((values,k)=>{
+  const color=k===0?"#1674d1":"#df4141";
+  let prev=null;
+
+  values.forEach((v,i)=>{
+   if(!Number.isFinite(v)){
+    prev=null;
+    return;
+   }
+
+   const px=x(i),py=y(v);
+
+   g.strokeStyle=color;
+   g.lineWidth=4;
+
+   if(prev){
+    g.beginPath();
+    g.moveTo(prev.x,prev.y);
+    g.lineTo(px,py);
+    g.stroke();
+   }
+
+   g.beginPath();
+
+   if(k===0){
+    g.moveTo(px-10,py-10);
+    g.lineTo(px+10,py+10);
+    g.moveTo(px+10,py-10);
+    g.lineTo(px-10,py+10);
+   }else{
+    g.arc(px,py,12,0,Math.PI*2);
+   }
+
+   g.stroke();
+   prev={x:px,y:py};
   });
-
-  ctx.fillStyle = "#192e48";
-  ctx.font = "bold 27px sans-serif";
-  ctx.textAlign = "left";
-  ctx.fillText("дБFS",20,38);
-
-  ctx.textAlign = "center";
-  ctx.fillText("Частота, Гц",W/2,H-22);
-
-  for (let ear = 0; ear < 2; ear++) {
-    const color = ear === 0
-      ? "#1674d1"
-      : "#e34242";
-
-    let previous = null;
-
-    freqs.forEach((freq,index) => {
-      const item = data.find(
-        d => d.freq === freq && d.ear === ear
-      );
-
-      if (!item || !Number.isFinite(item.value)) {
-        previous = null;
-        return;
-      }
-
-      const px = x(index);
-      const py = y(item.value);
-
-      ctx.strokeStyle = color;
-      ctx.lineWidth = 4.5;
-
-      if (previous) {
-        ctx.beginPath();
-        ctx.moveTo(previous.x,previous.y);
-        ctx.lineTo(px,py);
-        ctx.stroke();
-      }
-
-      ctx.beginPath();
-
-      if (ear === 0) {
-        ctx.moveTo(px-11,py-11);
-        ctx.lineTo(px+11,py+11);
-        ctx.moveTo(px+11,py-11);
-        ctx.lineTo(px-11,py+11);
-      } else {
-        ctx.arc(px,py,13,0,Math.PI*2);
-      }
-
-      ctx.stroke();
-
-      previous = {x:px,y:py};
-    });
-  }
+ });
 }
 
-function classify(value) {
-  if (value < 20) {
-    return "Нормальный слух";
-  }
+function recommendations(r){
+ const p=profile();
+ const messages=[];
 
-  if (value < 35) {
-    return "Лёгкая потеря слуха";
-  }
+ if(r.mode==="quick"){
+  const q=quickQuality(r.data);
 
-  if (value < 50) {
-    return "Умеренная потеря слуха";
-  }
-
-  if (value < 65) {
-    return "Умеренно тяжёлая потеря слуха";
-  }
-
-  if (value < 80) {
-    return "Тяжёлая потеря слуха";
-  }
-
-  if (value < 95) {
-    return "Глубокая потеря слуха";
-  }
-
-  return "Полная или практически полная потеря слуха";
-}
-
-function medical() {
-  reset();
-
-  render(`
-    <div class="card">
-
-      <h2>🩺 Медицинская аудиограмма</h2>
-
-      <p>
-        Введите результаты профессиональной
-        тональной аудиометрии.
-      </p>
-
-      <div class="warning">
-        Только значения в дБ HL,
-        полученные на медицинском аудиометре.
-        Результаты домашнего теста
-        сюда вводить нельзя.
-      </div>
-
-      <table>
-
-        <thead>
-          <tr>
-            <th>Гц</th>
-            <th>Левое</th>
-            <th>Правое</th>
-          </tr>
-        </thead>
-
-        <tbody>
-          ${
-            quickList.map(freq => `
-              <tr>
-                <td>${freq}</td>
-
-                <td>
-                  <input type="number"
-                         id="left${freq}"
-                         min="-20"
-                         max="130"
-                         step="0.1"
-                         aria-label="Левое ${freq} Гц"
-                         placeholder="дБ">
-                </td>
-
-                <td>
-                  <input type="number"
-                         id="right${freq}"
-                         min="-20"
-                         max="130"
-                         step="0.1"
-                         aria-label="Правое ${freq} Гц"
-                         placeholder="дБ">
-                </td>
-              </tr>
-            `).join("")
-          }
-        </tbody>
-
-      </table>
-
-      <p class="muted">
-        Укажите пороги воздушной проводимости.
-        Если на аудиограмме отмечено отсутствие
-        ответа, обратитесь к специалисту
-        для интерпретации.
-      </p>
-
-      <button onclick="calculateMedical()">
-        Рассчитать состояние слуха
-      </button>
-
-      <button class="secondary"
-              onclick="home()">
-        ← Назад
-      </button>
-
-    </div>
-  `);
-}
-
-function calculateMedical() {
-  const data = [[],[]];
-
-  for (let ear = 0; ear < 2; ear++) {
-    const prefix = ear === 0 ? "left" : "right";
-
-    for (const freq of quickList) {
-      const input = $(prefix + freq);
-      const value = input.valueAsNumber;
-
-      if (
-        !Number.isFinite(value) ||
-        value < -20 ||
-        value > 130
-      ) {
-        alert(
-          "Заполните все поля корректными " +
-          "значениями аудиограммы."
-        );
-
-        input.focus();
-        return;
-      }
-
-      data[ear].push(value);
-    }
-  }
-
-  showResult({
-    mode: "medical",
-    date: new Date().toISOString(),
-    data
-  });
-}
-
-function showMedicalResult(result) {
-  const averages = result.data.map(
-    values =>
-      values.reduce(
-        (sum,value) => sum + Number(value),
-        0
-      ) / 4
+  const hits=[0,1].map(ear=>
+   r.data.filter(d=>
+    !d.catch&&d.ear===ear&&d.hit
+   ).length
   );
 
-  const better = Math.min(...averages);
+  if(q.correctControls<3){
+   messages.push(
+    "Повторите тест: обнаружены ответы на задания без звука."
+   );
+  }
 
+  if(hits[0]===12&&hits[1]===12){
+   messages.push(
+    "Все тестовые сигналы обнаружены. Это не исключает потери слуха."
+   );
+  }else{
+   messages.push(
+    "Есть пропущенные сигналы. Повторите тест в тихой комнате."
+   );
+  }
+
+  if(Math.abs(hits[0]-hits[1])>=3){
+   messages.push(
+    "Результаты ушей различаются. Проверьте баланс наушников. Если разница сохраняется, обратитесь к сурдологу."
+   );
+  }
+ }
+
+ if(["full","high"].includes(r.mode)){
+  const missing=r.data.filter(
+   d=>d.status==="notDetected"
+  ).length;
+
+  const unstable=r.data.filter(
+   d=>["uncertain","variable"].includes(d.status)
+  ).length;
+
+  if(missing){
+   messages.push(
+    `Измерений без обнаружения сигнала: ${missing}. Это может быть связано как со слухом, так и с оборудованием.`
+   );
+  }
+
+  if(unstable){
+   messages.push(
+    `Нестабильных измерений: ${unstable}. Повторите исследование после отдыха.`
+   );
+  }
+ }
+
+ if(p.repeat||p.crowd||p.tv){
+  messages.push(
+   "В профиле указаны трудности понимания речи. Рекомендуется профессиональная речевая и тональная аудиометрия."
+  );
+ }
+
+ if(p.unequal){
+  messages.push(
+   "В профиле указана разница между ушами. Рекомендуется обследование у ЛОР-врача."
+  );
+ }
+
+ if(p.ring){
+  messages.push(
+   "При постоянном или беспокоящем шуме в ушах проконсультируйтесь со специалистом."
+  );
+ }
+
+ if(p.work){
+  messages.push(
+   "Используйте подходящие средства защиты слуха в шумной рабочей обстановке."
+  );
+ }
+
+ if(p.age&&Number(p.age)<18){
+  messages.push(
+   "Для ребёнка или подростка необходима возрастная методика обследования у специалиста."
+  );
+ }
+
+ if(!messages.length){
+  messages.push(
+   "При повторяющихся трудностях со слухом пройдите профессиональное обследование независимо от баллов."
+  );
+ }
+
+ return `
+ <h3>Персональные рекомендации</h3>
+ <ul>
+  ${messages.map(m=>`<li>${m}</li>`).join("")}
+ </ul>
+ `;
+}
+
+function showResult(r){
+ reset();
+ current=r;
+
+ let content="";
+
+ if(["full","high"].includes(r.mode)){
+  content=thresholdReport(r);
+ }else if(r.mode==="medical"){
+  content=medicalReport(r);
+ }else if(r.mode==="tinnitus"){
+  content=tinnitusReport(r);
+ }else{
+  content=scoreReport(r);
+ }
+
+ render(`
+ <div class="card">
+
+  <h2>${escapeText(TITLES[r.mode])}</h2>
+
+  <p class="muted">
+   ${escapeText(new Date(r.date).toLocaleString("ru-RU"))}
+  </p>
+
+  ${r.headphones?`
+   <p class="muted">
+    Наушники: ${escapeText(r.headphones)}
+   </p>
+  `:""}
+
+  ${content}
+
+  ${recommendations(r)}
+
+  <div class="warning">
+   Приложение не ставит диагноз.
+   При внезапном ухудшении слуха обратитесь
+   за срочной медицинской помощью сегодня.
+  </div>
+
+  <button class="success"
+  id="saveResult"
+  onclick="saveResult()">
+   💾 Сохранить
+  </button>
+
+  <button class="secondary"
+  onclick="window.print()">
+   📄 Печать / PDF
+  </button>
+
+  ${back()}
+
+ </div>
+ `);
+
+ if(["full","high"].includes(r.mode)){
+  const freqs=[...new Set(
+   r.data.map(d=>d.freq)
+  )].sort((a,b)=>a-b);
+
+  const series=[0,1].map(ear=>
+   freqs.map(freq=>{
+    const item=r.data.find(
+     d=>d.ear===ear&&d.freq===freq
+    );
+    return item?.value??null;
+   })
+  );
+
+  const labels=freqs.map(
+   f=>f>=1000?f/1000+"k":f
+  );
+
+  drawGraph(labels,series,-78,-30,true,"дБFS");
+ }
+}
+
+function saveResult(){
+ if(!current)return;
+
+ const records=historyData().filter(
+  r=>r.date!==current.date
+ );
+
+ records.unshift(current);
+
+ if(write(HKEY,records.slice(0,200))){
+  $("saveResult").disabled=true;
+  $("saveResult").textContent="✓ Сохранено";
+ }
+}
+
+function medicalPage(){
+ reset();
+
+ render(`
+ <div class="card">
+  <h2>🩺 Медицинская аудиограмма</h2>
+
+  <div class="warning">
+   Используйте только профессионально измеренные
+   пороги воздушной проводимости в дБ HL.
+   Не вводите цифровые значения домашнего теста.
+  </div>
+
+  <table>
+   <tr>
+    <th>Гц</th>
+    <th>Левое</th>
+    <th>Правое</th>
+   </tr>
+
+   ${QUICK.map(f=>`
+    <tr>
+     <td>${f}</td>
+     <td>
+      <input type="number" id="ml${f}"
+      min="-20" max="130" step="0.1"
+      placeholder="дБ">
+     </td>
+     <td>
+      <input type="number" id="mr${f}"
+      min="-20" max="130" step="0.1"
+      placeholder="дБ">
+     </td>
+    </tr>
+   `).join("")}
+  </table>
+
+  <p class="muted">
+   Если на аудиограмме указано отсутствие ответа,
+   самостоятельный расчёт неприменим.
+  </p>
+
+  <button onclick="calculateMedical()">
+   Рассчитать
+  </button>
+
+  ${back()}
+ </div>
+ `);
+}
+
+function classify(v){
+ if(v<20)return "Нормальный слух";
+ if(v<35)return "Лёгкая потеря слуха";
+ if(v<50)return "Умеренная потеря слуха";
+ if(v<65)return "Умеренно тяжёлая потеря слуха";
+ if(v<80)return "Тяжёлая потеря слуха";
+ if(v<95)return "Глубокая потеря слуха";
+
+ return "Полная или практически полная потеря слуха";
+}
+
+function calculateMedical(){
+ const data=[];
+
+ for(const prefix of ["ml","mr"]){
+  const values=[];
+
+  for(const f of QUICK){
+   const v=$(prefix+f).valueAsNumber;
+
+   if(!Number.isFinite(v)||v< -20||v>130){
+    alert("Заполните все восемь полей.");
+    return;
+   }
+
+   values.push(v);
+  }
+
+  data.push(values);
+ }
+
+ showResult({
+  date:new Date().toISOString(),
+  mode:"medical",
+  data
+ });
+}
+
+function medicalReport(r){
+ if(
+  r.data.length!==2||
+  !r.data.every(row=>
+   Array.isArray(row)&&row.length===4&&
+   row.every(Number.isFinite)
+  )
+ ){
+  return "<p>Некорректные данные.</p>";
+ }
+
+ const averages=r.data.map(
+  row=>row.reduce((a,b)=>a+b,0)/4
+ );
+
+ return `
+ ${averages.map((v,i)=>`
+  <div class="panel">
+   <h3>${i===0?"Левое":"Правое"} ухо</h3>
+   <div class="big">${v.toFixed(2)}</div>
+   <p>дБ HL</p>
+   <strong>${classify(v)}</strong>
+  </div>
+ `).join("")}
+
+ <h3>По лучше слышащему уху</h3>
+
+ <p>${classify(Math.min(...averages))}</p>
+
+ <p class="muted">
+  Классификационные диапазоны ВОЗ для взрослых.
+  Средний порог рассчитан по 500, 1000,
+  2000 и 4000 Гц. Расчёт не определяет причину
+  нарушения и не исключает одностороннюю потерю.
+ </p>
+ `;
+}
+
+function tinnitusPage(){
+ reset();
+
+ render(`
+ <div class="card">
+
+  <h2>👂 Дневник шума в ушах</h2>
+
+  <label>
+   Где ощущается шум?
+
+   <select id="ringEar">
+    <option>Оба уха</option>
+    <option>Левое ухо</option>
+    <option>Правое ухо</option>
+    <option>В голове</option>
+   </select>
+  </label>
+
+  <label>
+   Характер шума
+
+   <select id="ringType">
+    <option>Писк</option>
+    <option>Звон</option>
+    <option>Гул</option>
+    <option>Шипение</option>
+    <option>Пульсирующий шум</option>
+    <option>Другой</option>
+   </select>
+  </label>
+
+  <label>
+   Насколько мешает шум?
+   <strong id="severityText">5</strong>/10
+
+   <input type="range"
+   id="severity"
+   min="0" max="10" value="5"
+   oninput="$('severityText').textContent=this.value">
+  </label>
+
+  <label>
+   Влияние на сон
+   <select id="ringSleep">
+    <option>Не мешает</option>
+    <option>Немного мешает</option>
+    <option>Сильно мешает</option>
+   </select>
+  </label>
+
+  <label>
+   Заметки
+   <textarea id="ringNote"
+   maxlength="500"
+   placeholder="Когда появился шум, что его усиливает…"></textarea>
+  </label>
+
+  <button onclick="recordTinnitus()">
+   Сформировать запись
+  </button>
+
+  <div class="warning">
+   При одностороннем или пульсирующем шуме
+   требуется медицинская оценка.
+   При внезапном снижении слуха —
+   срочная помощь сегодня.
+  </div>
+
+  ${back()}
+ </div>
+ `);
+}
+
+function recordTinnitus(){
+ showResult({
+  date:new Date().toISOString(),
+  mode:"tinnitus",
+  data:[{
+   ear:$("ringEar").value,
+   type:$("ringType").value,
+   severity:Number($("severity").value),
+   sleep:$("ringSleep").value,
+   note:$("ringNote").value
+  }]
+ });
+}
+
+function tinnitusReport(r){
+ const d=r.data[0]||{};
+
+ return `
+ <div class="panel">
+  <p>${escapeText(d.ear)}</p>
+  <h3>${escapeText(d.type)}</h3>
+  <div class="big">${Number(d.severity)}/10</div>
+  <p>Субъективная выраженность шума</p>
+  <p>Сон: ${escapeText(d.sleep)}</p>
+  <p>${escapeText(d.note)}</p>
+ </div>
+
+ ${d.type==="Пульсирующий шум"?`
+  <div class="warning">
+   Пульсирующий шум требует медицинского
+   обследования. Не откладывайте обращение.
+  </div>
+ `:""}
+ `;
+}
+
+function historyPage(){
+ reset();
+
+ const records=historyData();
+
+ render(`
+ <div class="card">
+  <h2>📅 История обследований</h2>
+
+  <p>Сохранено: ${records.length}</p>
+
+  ${records.map((r,i)=>`
+   <div class="panel">
+    <strong>${escapeText(TITLES[r.mode])}</strong>
+
+    <p class="muted">
+     ${escapeText(
+      new Date(r.date).toLocaleString("ru-RU")
+     )}
+    </p>
+
+    <button onclick="openRecord(${i})">
+     Открыть
+    </button>
+
+    <button class="secondary"
+    onclick="deleteRecord(${i})">
+     Удалить
+    </button>
+   </div>
+  `).join("")}
+
+  ${records.length?`
+   <button class="secondary"
+   onclick="exportData()">
+    Экспорт результатов JSON
+   </button>
+
+   <button class="danger"
+   onclick="deleteAll()">
+    Удалить все данные
+   </button>
+  `:"<p class='muted'>История пока пуста.</p>"}
+
+  <div class="warning">
+   Информация хранится в браузере без отдельного
+   шифрования. Очистка данных сайта может удалить
+   историю. Экспорт содержит личные результаты.
+  </div>
+
+  ${back()}
+ </div>
+ `);
+}
+
+function openRecord(i){
+ const r=historyData()[i];
+ if(r)showResult(r);
+}
+
+function deleteRecord(i){
+ if(!confirm("Удалить запись?"))return;
+
+ const records=historyData();
+ records.splice(i,1);
+
+ if(write(HKEY,records))historyPage();
+}
+
+function deleteAll(){
+ if(!confirm("Удалить историю и профиль?"))return;
+
+ try{
+  localStorage.removeItem(HKEY);
+  localStorage.removeItem(PKEY);
+  current=null;
+  lastNoise=null;
+  home();
+ }catch(e){
+  alert("Удаление недоступно.");
+ }
+}
+
+function exportData(){
+ const blob=new Blob([
+  JSON.stringify(historyData(),null,2)
+ ],{type:"application/json"});
+
+ const url=URL.createObjectURL(blob);
+
+ const a=document.createElement("a");
+
+ a.href=url;
+ a.download="moy-sluh-results.json";
+
+ document.body.appendChild(a);
+ a.click();
+ a.remove();
+
+ setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+
+function dynamics(){
+ reset();
+
+ const records=historyData().filter(
+  r=>r.mode==="quick"
+ );
+
+ const latest=records[0];
+
+ if(!latest){
   render(`
-    <div class="card">
-
-      <h2>Результаты аудиограммы</h2>
-
-      <p class="muted">
-        ${escapeHTML(
-          new Date(result.date)
-            .toLocaleString("ru-RU")
-        )}
-      </p>
-
-      ${
-        averages.map((value,ear) => `
-          <div class="panel">
-
-            <h3>
-              ${ear === 0
-                ? "🔵 Левое ухо"
-                : "🔴 Правое ухо"}
-            </h3>
-
-            <div class="score">
-              ${value.toFixed(2)}
-            </div>
-
-            <p>дБ HL</p>
-
-            <strong class="${
-              value < 20
-                ? "good"
-                : value < 50
-                ? "yellow"
-                : "bad"
-            }">
-              ${classify(value)}
-            </strong>
-
-          </div>
-        `).join("")
-      }
-
-      <h3>Общая классификация</h3>
-
-      <div class="panel">
-        <strong>${classify(better)}</strong>
-
-        <p>
-          Средний порог лучше слышащего уха:
-          ${better.toFixed(2)} дБ HL.
-        </p>
-      </div>
-
-      <div class="warning">
-        Расчёт по классификационным диапазонам
-        ВОЗ для взрослых. Нормальный результат
-        лучше слышащего уха не исключает
-        одностороннюю потерю слуха.
-        Причину нарушения определяет врач.
-      </div>
-
-      ${resultButtons()}
-
-    </div>
+   <div class="card">
+    <h2>📈 Динамика</h2>
+    <p>
+     Сохраните результаты быстрого теста,
+     чтобы отслеживать изменения.
+    </p>
+    ${back()}
+   </div>
   `);
+  return;
+ }
+
+ const selected=records.filter(
+  r=>r.headphones===latest.headphones
+ ).slice(0,8).reverse();
+
+ const series=[0,1].map(ear=>
+  selected.map(r=>
+   r.data.filter(d=>
+    !d.catch&&d.ear===ear&&d.hit
+   ).length
+  )
+ );
+
+ render(`
+ <div class="card">
+
+  <h2>📈 Динамика результатов</h2>
+
+  <p class="muted">
+   Быстрые проверки с одинаковым названием
+   модели наушников.
+  </p>
+
+  <canvas id="chart"
+  width="960" height="600"></canvas>
+
+  <p class="center">
+   <span class="blue">× Левое ухо</span>
+   &nbsp;
+   <span class="bad">○ Правое ухо</span>
+  </p>
+
+  <table>
+   <tr>
+    <th>Дата</th>
+    <th>Левое</th>
+    <th>Правое</th>
+   </tr>
+
+   ${selected.map((r,i)=>`
+    <tr>
+     <td>
+      ${escapeText(new Date(r.date)
+      .toLocaleDateString("ru-RU"))}
+     </td>
+
+     <td>${series[0][i]}/12</td>
+     <td>${series[1][i]}/12</td>
+    </tr>
+   `).join("")}
+
+  </table>
+
+  <div class="warning">
+   Сравнивайте только обследования, проведённые
+   при одинаковой громкости, в одинаковых
+   наушниках и сопоставимых условиях.
+   Изменение баллов не доказывает изменение
+   медицинского порога слуха.
+  </div>
+
+  ${back()}
+
+ </div>
+ `);
+
+ const labels=selected.map(r=>
+  new Date(r.date).toLocaleDateString(
+   "ru-RU",{day:"2-digit",month:"2-digit"}
+  )
+ );
+
+ drawGraph(labels,series,0,12,false,"Ответы");
 }
 
-function validRecord(record) {
-  if (
-    !record ||
-    !Object.prototype.hasOwnProperty.call(
-      names,record.mode
-    ) ||
-    !Array.isArray(record.data) ||
-    !Number.isFinite(Date.parse(record.date))
-  ) return false;
-
-  if (record.mode === "medical") {
-    return record.data.length === 2 &&
-      record.data.every(
-        values =>
-          Array.isArray(values) &&
-          values.length === 4 &&
-          values.every(
-            value =>
-              Number.isFinite(value) &&
-              value >= -20 &&
-              value <= 130
-          )
-      );
-  }
-
-  return record.data.length > 0 &&
-    record.data.length <= 100 &&
-    record.data.every(
-      item =>
-        item &&
-        typeof item === "object" &&
-        [0,1,2].includes(item.ear) &&
-        (
-          item.freq === undefined ||
-          frequencyList.includes(item.freq)
-        )
-    );
-}
-
-function readHistory() {
-  try {
-    const records = JSON.parse(
-      localStorage.getItem(HISTORY_KEY) || "[]"
-    );
-
-    return Array.isArray(records)
-      ? records.filter(validRecord)
-      : [];
-  } catch (e) {
-    return [];
-  }
-}
-
-function saveResult() {
-  if (!currentResult) return;
-
-  try {
-    const records = readHistory().filter(
-      item => item.date !== currentResult.date
-    );
-
-    records.unshift(currentResult);
-
-    localStorage.setItem(
-      HISTORY_KEY,
-      JSON.stringify(records.slice(0,100))
-    );
-
-    $("saveButton").textContent =
-      "✓ Результат сохранён";
-
-    $("saveButton").disabled = true;
-
-  } catch (e) {
-    alert(
-      "Safari не разрешил сохранить данные. " +
-      "Используйте печать или сохранение в PDF."
-    );
-  }
-}
-
-function historyPage() {
-  reset();
-
-  const records = readHistory();
-
-  render(`
-    <div class="card">
-
-      <h2>📅 История проверок</h2>
-
-      <p class="muted">
-        Сохранено результатов: ${records.length}
-      </p>
-
-      ${
-        records.length
-          ? records.map((record,index) => `
-              <div class="panel">
-
-                <strong>
-                  ${escapeHTML(names[record.mode])}
-                </strong>
-
-                <p class="muted">
-                  ${escapeHTML(
-                    new Date(record.date)
-                      .toLocaleString("ru-RU")
-                  )}
-                </p>
-
-                <button onclick="openRecord(${index})">
-                  Открыть результат
-                </button>
-
-                <button class="secondary"
-                        onclick="deleteRecord(${index})">
-                  Удалить
-                </button>
-
-              </div>
-            `).join("")
-          : `
-            <div class="panel center">
-              Пока нет сохранённых обследований.
-            </div>
-          `
-      }
-
-      <div class="warning">
-        Результаты хранятся в этом браузере
-        без отдельного шифрования.
-        Очистка данных сайта может удалить историю.
-        Не сохраняйте медицинские данные
-        на чужом устройстве.
-      </div>
-
-      ${
-        records.length
-          ? `
-            <button class="danger"
-                    onclick="clearHistory()">
-              Удалить всю историю
-            </button>
-          `
-          : ""
-      }
-
-      <button class="secondary"
-              onclick="home()">
-        На главную
-      </button>
-
-    </div>
-  `);
-}
-
-function openRecord(index) {
-  const record = readHistory()[index];
-
-  if (record) showResult(record);
-}
-
-function deleteRecord(index) {
-  if (!confirm("Удалить этот результат?")) return;
-
-  try {
-    const records = readHistory();
-
-    records.splice(index,1);
-
-    localStorage.setItem(
-      HISTORY_KEY,
-      JSON.stringify(records)
-    );
-
-    historyPage();
-  } catch (e) {
-    alert("Не удалось удалить результат.");
-  }
-}
-
-function clearHistory() {
-  if (
-    !confirm("Удалить все сохранённые результаты?")
-  ) return;
-
-  try {
-    localStorage.removeItem(HISTORY_KEY);
-    historyPage();
-  } catch (e) {
-    alert("Не удалось очистить историю.");
-  }
-}
-
-function information() {
-  reset();
-
-  render(`
-    <div class="card">
-
-      <h2>👂 Человеческий слух</h2>
-
-      <p>
-        Слух позволяет воспринимать колебания
-        воздуха, различать речь, музыку
-        и окружающие звуки.
-      </p>
-
-      <div class="panel">
-        <h3>Наружное ухо</h3>
-        Улавливает звуковые волны
-        и направляет их к барабанной перепонке.
-      </div>
-
-      <div class="panel">
-        <h3>Среднее ухо</h3>
-        Передаёт колебания через молоточек,
-        наковальню и стремечко.
-      </div>
-
-      <div class="panel">
-        <h3>Внутреннее ухо</h3>
-        Волосковые клетки улитки преобразуют
-        механические колебания в нервные сигналы.
-      </div>
-
-      <div class="panel">
-        <h3>Слуховой нерв и мозг</h3>
-        Передают и обрабатывают сигналы,
-        позволяя распознавать звуки и речь.
-      </div>
-
-      <h2>Частотный диапазон</h2>
-
-      <table>
-        <tr><th>Частота</th><th>Характеристика</th></tr>
-        <tr><td>125 Гц</td><td>Низкие звуки</td></tr>
-        <tr><td>250 Гц</td><td>Низкий голос</td></tr>
-        <tr><td>500 Гц</td><td>Речевые звуки</td></tr>
-        <tr><td>1 000 Гц</td><td>Речь</td></tr>
-        <tr><td>2 000 Гц</td><td>Разборчивость</td></tr>
-        <tr><td>4 000 Гц</td><td>Согласные</td></tr>
-        <tr><td>6 000 Гц</td><td>Высокие звуки</td></tr>
-        <tr><td>8 000 Гц</td><td>Высокие звуки</td></tr>
-        <tr><td>12 000 Гц</td><td>Очень высокие</td></tr>
-        <tr><td>16 000 Гц</td><td>Очень высокие</td></tr>
-      </table>
-
-      <p>
-        Молодой человек в идеальных условиях
-        может слышать примерно от 20 до 20 000 Гц.
-        С возрастом верхняя граница часто снижается.
-      </p>
-
-      <h2>Степени потери слуха</h2>
-
-      <p class="muted">
-        Классификационные диапазоны ВОЗ
-        для взрослых.
-      </p>
-
-      <table>
-
-        <tr>
-          <th>дБ HL</th>
-          <th>Состояние</th>
-        </tr>
-
-        <tr>
-          <td>Менее 20</td>
-          <td class="good">Нормальный слух</td>
-        </tr>
-
-        <tr>
-          <td>20–34</td>
-          <td>Лёгкая потеря</td>
-        </tr>
-
-        <tr>
-          <td>35–49</td>
-          <td>Умеренная потеря</td>
-        </tr>
-
-        <tr>
-          <td>50–64</td>
-          <td>Умеренно тяжёлая</td>
-        </tr>
-
-        <tr>
-          <td>65–79</td>
-          <td>Тяжёлая потеря</td>
-        </tr>
-
-        <tr>
-          <td>80–94</td>
-          <td>Глубокая потеря</td>
-        </tr>
-
-        <tr>
-          <td>95 и более</td>
-          <td>Полная или практически полная</td>
-        </tr>
-
-      </table>
-
-      <h2>Когда обратиться к врачу</h2>
-
-      <ul>
-        <li>Часто приходится переспрашивать.</li>
-        <li>Сложно понимать речь в шуме.</li>
-        <li>Одно ухо слышит хуже другого.</li>
-        <li>Появился постоянный шум в ушах.</li>
-        <li>Приходится увеличивать громкость телевизора.</li>
-        <li>Появились боль или выделения из уха.</li>
-      </ul>
-
-      <div class="warning">
-        При внезапном снижении слуха,
-        особенно на одно ухо, необходима
-        срочная медицинская помощь сегодня.
-      </div>
-
-      <h2>О приложении</h2>
-
-      <p>
-        Домашние тесты измеряют обнаружение
-        цифровых сигналов. Они не измеряют
-        медицинские пороги слуха в дБ HL.
-      </p>
-
-      <p>
-        Речевые задания используют голос
-        операционной системы. Громкость речи
-        и фонового шума не откалибрована.
-        На некоторых устройствах браузер
-        может изменять громкость фонового звука
-        при воспроизведении речи.
-      </p>
-
-      <p>
-        Приложение не заменяет обследование
-        у ЛОР-врача или сурдолога.
-      </p>
-
-      <button onclick="home()">
-        Вернуться на главную
-      </button>
-
-    </div>
-  `);
+function about(){
+ reset();
+
+ render(`
+ <div class="card">
+
+  <h2>👂 Как работает слух</h2>
+
+  <p>
+   Звуковые волны проходят через наружное
+   и среднее ухо. Во внутреннем ухе волосковые
+   клетки преобразуют колебания в нервные сигналы,
+   которые обрабатываются мозгом.
+  </p>
+
+  <h3>Проверяемые частоты</h3>
+
+  <p>${FREQ.join(", ")} Гц.</p>
+
+  <h3>Классификация потери слуха</h3>
+
+  <table>
+   <tr><th>дБ HL</th><th>Состояние</th></tr>
+   <tr><td>Менее 20</td><td>Нормальный слух</td></tr>
+   <tr><td>20–34</td><td>Лёгкая потеря</td></tr>
+   <tr><td>35–49</td><td>Умеренная</td></tr>
+   <tr><td>50–64</td><td>Умеренно тяжёлая</td></tr>
+   <tr><td>65–79</td><td>Тяжёлая</td></tr>
+   <tr><td>80–94</td><td>Глубокая</td></tr>
+   <tr><td>95 и более</td><td>Практически полная</td></tr>
+  </table>
+
+  <div class="panel">
+   <h3>дБFS</h3>
+   Уровень цифрового сигнала.
+   Используется в домашних тестах приложения.
+  </div>
+
+  <div class="panel">
+   <h3>дБ HL</h3>
+   Стандартизированный аудиометрический уровень.
+   Требует откалиброванного оборудования.
+  </div>
+
+  <div class="panel">
+   <h3>Проверка речи</h3>
+   Используется встроенный синтезатор телефона.
+   Работа голоса зависит от настроек iOS.
+   Системный голос может воспроизводиться
+   через отдельный аудиоканал.
+  </div>
+
+  <div class="warning">
+   Прототип не прошёл клиническую валидацию.
+   Он не предназначен для постановки диагноза,
+   назначения лечения или настройки слухового
+   аппарата.
+  </div>
+
+  ${back()}
+ </div>
+ `);
 }
 
 home();
